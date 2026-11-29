@@ -44,6 +44,13 @@ const models = [
 	},
 ];
 
+const PIPELINE_NODES = [
+	{ label: '01 / SOURCE', title: 'Oracle EBS R12 & Legacy' },
+	{ label: '02 / TRANSFORM', title: 'PL/SQL · OIC · APIs' },
+	{ label: '03 / CLOUD & TRANSFER', title: 'AWS Lambda · SFTP · S3' },
+	{ label: '04 / OUTCOME', title: 'OTBI · ATP · Reporting' },
+];
+
 export function Engagements() {
 	return (
 		<section id="engagements" className="engagements section-rail">
@@ -52,6 +59,37 @@ export function Engagements() {
 				<h2>Flexible support.<br /><em>Built around your team.</em></h2>
 				<p>Engage Benova for focused technical design, full-cycle conversions and integrations, or ongoing production support.</p>
 			</ScrollReveal>
+
+			<ScrollReveal delay={0.08} className="integration-showcase">
+				<div className="integration-visual">
+					<img
+						src="/images/cloud-integration.jpg"
+						width={1408}
+						height={768}
+						loading="lazy"
+						alt="Connected cloud infrastructure nodes with glowing blue data pathways"
+					/>
+					<div className="integration-overlay">
+						<span className="eyebrow"><span className="status-dot is-live" /> CONNECTED ARCHITECTURE FLOW</span>
+						<div className="pipeline-track" aria-label="Oracle to Cloud integration flow">
+							{PIPELINE_NODES.map((node, idx) => (
+								<div key={node.label} className="pipeline-step">
+									<div className="pipeline-node">
+										<span>{node.label}</span>
+										<strong>{node.title}</strong>
+									</div>
+									{idx < PIPELINE_NODES.length - 1 && (
+										<div className="pipeline-connector" aria-hidden="true">
+											<span className="pipeline-pulse" style={{ animationDelay: `${idx * 0.45}s` }} />
+										</div>
+									)}
+								</div>
+							))}
+						</div>
+					</div>
+				</div>
+			</ScrollReveal>
+
 			<div className="engagement-grid">
 				{models.map((model, index) => {
 					const Icon = model.icon;

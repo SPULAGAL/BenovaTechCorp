@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight, ChevronDown, Menu, X } from 'lucide-react';
 import { ThemeSelector } from '@/components/theme-selector';
+import { ScrollProgress } from '@/components/scroll-progress';
 import { useScrollSpy } from '@/hooks/use-scroll-spy';
 import { services } from '@/data/services';
 
@@ -95,6 +96,7 @@ export function SiteHeader() {
 					{menuOpen ? <X size={22} /> : <Menu size={22} />}
 				</button>
 			</div>
+			<ScrollProgress />
 		</header>
 	);
 }

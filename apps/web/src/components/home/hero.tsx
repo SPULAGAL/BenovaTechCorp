@@ -1,3 +1,4 @@
+import { motion, useReducedMotion } from 'framer-motion';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 
 export const infrastructureImage = '/images/hero-infrastructure.png';
@@ -10,11 +11,14 @@ const CAPABILITY_PILLARS = [
 ];
 
 export function Hero() {
+	const reduce = useReducedMotion();
+
 	return (
 		<section className="hero" aria-labelledby="hero-title">
+			<div className="hero-grid-bg" aria-hidden="true" />
 			<div className="hero-topline">
 				<span className="eyebrow">
-					<span className="status-dot" /> 14+ YEARS OF ORACLE &amp; CLOUD EXPERTISE
+					<span className="status-dot is-live" /> 14+ YEARS OF ORACLE &amp; CLOUD EXPERTISE
 				</span>
 				<span className="eyebrow hero-ref">BUILT ON STRONG FOUNDATIONS</span>
 			</div>
@@ -24,7 +28,12 @@ export function Hero() {
 				<em>Clear direction.</em>
 			</h1>
 			<div className="hero-lower">
-				<div className="hero-copy">
+				<motion.div
+					className="hero-copy"
+					initial={reduce ? false : { opacity: 0, y: 18 }}
+					animate={reduce ? undefined : { opacity: 1, y: 0 }}
+					transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+				>
 					<p>
 						Practical Oracle Applications, Fusion Cloud integration, and AWS engineering backed by 14+ years of full-lifecycle consulting—from R12 upgrades and RICEW delivery to automation and production support.
 					</p>
@@ -34,33 +43,45 @@ export function Hero() {
 					<a href="#expertise" className="explore-link">
 						Explore our expertise <ArrowDown size={16} />
 					</a>
-				</div>
-				<figure className="infrastructure">
+				</motion.div>
+				<motion.figure
+					className="infrastructure"
+					initial={reduce ? false : { opacity: 0, y: 24, scale: 0.985 }}
+					animate={reduce ? undefined : { opacity: 1, y: 0, scale: 1 }}
+					transition={{ duration: 0.65, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+				>
 					<div className="exhibit-label">
 						<span>01 / THE FOUNDATION</span>
 						<span>ORACLE → CLOUD</span>
 					</div>
-					<img
-						src={infrastructureImage}
-						width={1344}
-						height={768}
-						alt="Server racks in a modern data center"
-						fetchPriority="high"
-					/>
+					<div className="exhibit-frame">
+						<img
+							src={infrastructureImage}
+							width={1344}
+							height={768}
+							alt="Server racks in a modern data center"
+							fetchPriority="high"
+						/>
+					</div>
 					<figcaption>
-						<span className="status-dot" /> Reliable at the core. Ready for what’s next.
+						<span className="status-dot is-live" /> Reliable at the core. Ready for what’s next.
 					</figcaption>
 					<span className="image-cross" aria-hidden="true">+</span>
-				</figure>
+				</motion.figure>
 			</div>
-			<div className="hero-bottom">
+			<motion.div
+				className="hero-bottom"
+				initial={reduce ? false : { opacity: 0 }}
+				animate={reduce ? undefined : { opacity: 1 }}
+				transition={{ duration: 0.6, delay: 0.2 }}
+			>
 				<div className="hero-pillars">
 					{CAPABILITY_PILLARS.map((pillar) => (
 						<span key={pillar}>{pillar}</span>
 					))}
 				</div>
 				<span>DESIGN / DELIVERY / PRODUCTION SUPPORT</span>
-			</div>
+			</motion.div>
 		</section>
 	);
 }

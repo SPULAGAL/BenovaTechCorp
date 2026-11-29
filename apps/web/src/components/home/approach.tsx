@@ -10,6 +10,21 @@ export function Approach() {
 					<h2>Understand first.<br />Build with purpose.</h2>
 					<p>Good consulting starts with listening. We connect technical decisions to your business priorities—delivering clean code, thorough documentation, and clear communication at every step.</p>
 					<a href="#contact" className="text-link">Let’s discuss your priorities <ArrowUpRight size={18} /></a>
+					<figure className="approach-visual">
+						<div className="exhibit-frame">
+							<img
+								src="/images/engineering-collaboration.jpg"
+								width={1408}
+								height={768}
+								loading="lazy"
+								alt="Dark minimalist engineering studio displaying system topology diagrams"
+							/>
+						</div>
+						<figcaption>
+							<span>DELIVERY DISCIPLINE</span>
+							<span>MD-70 · UTP · UAT · SR SUPPORT</span>
+						</figcaption>
+					</figure>
 				</ScrollReveal>
 				<ScrollReveal delay={0.15}>
 					<ol className="process">

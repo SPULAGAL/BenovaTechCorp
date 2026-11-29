@@ -13,11 +13,30 @@ export function Expertise() {
 				<h2>The right expertise.<br /><em>Where it matters.</em></h2>
 				<p>Focused consulting across the databases, cloud platforms, and automation that keep your business moving.</p>
 			</ScrollReveal>
+
+			<ScrollReveal delay={0.08} className="visual-exhibit">
+				<figure className="exhibit-banner">
+					<div className="exhibit-frame">
+						<img
+							src="/images/oracle-architecture.jpg"
+							width={1408}
+							height={768}
+							loading="lazy"
+							alt="Enterprise Oracle server infrastructure with blue optical pathways"
+						/>
+					</div>
+					<figcaption className="exhibit-caption">
+						<span className="eyebrow"><span className="status-dot is-live" /> ENTERPRISE ORACLE &amp; CLOUD FOUNDATION</span>
+						<span>EBS R12 · FUSION CLOUD · OAF · PL/SQL · AWS</span>
+					</figcaption>
+				</figure>
+			</ScrollReveal>
+
 			<div className="service-list">
 				{services.map((service, i) => {
 					const Icon = icons[i];
 					return (
-						<ScrollReveal key={service.number} delay={i * 0.08}>
+						<ScrollReveal key={service.number} delay={i * 0.07}>
 							<article id={service.id} className="service">
 								<div className="service-number">
 									{service.number}
