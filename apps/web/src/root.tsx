@@ -12,6 +12,7 @@ import stylesheet from '@/index.css?url';
 import { siteOrigin } from '@/lib/site-origin.server';
 import { SiteHeader } from '@/components/site-header';
 import { SiteFooter } from '@/components/site-footer';
+import { ChatAssistant } from '@/components/chat-assistant';
 
 export const links: Route.LinksFunction = () => [
 	{ rel: 'stylesheet', href: stylesheet, precedence: 'default' },
@@ -77,6 +78,7 @@ export default function App() {
 			<SiteHeader />
 			<Outlet />
 			<SiteFooter />
+			<ChatAssistant />
 		</>
 	);
 }
