@@ -3,12 +3,19 @@
   "type": "module",
   "version": "1.0.0",
   "private": true,
+  "main": "index.js",
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "scripts": {
     "dev": "npm run dev --prefix apps/web",
     "build": "npm run build --prefix apps/web",
-    "start": "npm run start --prefix apps/web",
+    "start": "node index.js",
     "lint": "npm run lint --prefix apps/web",
     "typecheck": "npm run typecheck --prefix apps/web"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
   },
   "workspaces": [
     "apps/web"

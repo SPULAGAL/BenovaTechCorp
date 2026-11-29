@@ -46,7 +46,7 @@ process.env.NODE_ENV ??= 'production';
 
 const isDevelopment = process.env.NODE_ENV === 'development';
 const port = Number(process.env.PORT ?? 3000);
-const host = process.env.HOST ?? '::';
+const host = process.env.HOST ?? '0.0.0.0';
 const serverAppEntry = path.join(appDirectory, 'server/app.ts');
 const SERVER_APP_RELOAD_DELAY_MS = 300;
 const REALTIME_PATH = '/ws';
