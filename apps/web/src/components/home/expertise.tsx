@@ -5,6 +5,25 @@ import { selectContactService } from '@/lib/contact-events';
 
 const icons = [Database, Cloud, Settings2, Code2, Sparkles];
 
+const PLATFORM_STACK = [
+	{
+		group: 'ORACLE APPLICATIONS',
+		items: ['Oracle EBS R12 / 11i', 'HRMS & iRecruitment', 'Oracle Projects', 'Order Management & Inventory', 'Oracle Alerts & SysAdmin'],
+	},
+	{
+		group: 'EXTENSIONS & REPORTING',
+		items: ['OAF & ADF', 'Oracle Workflow', 'BI / XML Publisher', 'XML Bursting', 'HCM Cloud OTBI'],
+	},
+	{
+		group: 'CLOUD & INTEGRATION',
+		items: ['OIC & ATP', 'AWS Transfer Family (SFTP)', 'AWS Lambda & S3', 'EC2 & IAM Policies', 'Workday & Open APIs'],
+	},
+	{
+		group: 'CODE & GOVERNANCE',
+		items: ['SQL & PL/SQL', 'SQL*Loader', 'Core Java & Node.js', 'Unix Shell Scripting', 'MD-70 / UTP / Oracle SRs'],
+	},
+];
+
 export function Expertise() {
 	return (
 		<section id="expertise" className="expertise section-rail">
@@ -76,6 +95,25 @@ export function Expertise() {
 					);
 				})}
 			</div>
+
+			<ScrollReveal delay={0.08} className="stack-matrix">
+				<div className="stack-header">
+					<span className="eyebrow">PLATFORMS &amp; TECHNICAL ECOSYSTEM</span>
+					<p>Core technologies, frameworks, and cloud services supported across engagements.</p>
+				</div>
+				<div className="stack-grid">
+					{PLATFORM_STACK.map((col) => (
+						<div key={col.group} className="stack-col">
+							<span className="eyebrow">{col.group}</span>
+							<ul>
+								{col.items.map((item) => (
+									<li key={item}>{item}</li>
+								))}
+							</ul>
+						</div>
+					))}
+				</div>
+			</ScrollReveal>
 		</section>
 	);
 }

@@ -64,7 +64,7 @@ export function Contact() {
 	return (
 		<section id="contact" className="contact section-rail">
 			<ScrollReveal>
-				<span className="eyebrow">05 / LET’S CONNECT</span>
+				<span className="eyebrow">06 / LET’S CONNECT</span>
 				<h2>Your next step,<br /><em>made clearer.</em></h2>
 				<p>Tell us about your Oracle or cloud challenges. Let’s explore how we can help.</p>
 				<span className="contact-note">A conversation first. A solution that fits.</span>

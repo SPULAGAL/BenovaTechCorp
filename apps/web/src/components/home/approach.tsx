@@ -1,12 +1,19 @@
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, ShieldCheck } from 'lucide-react';
 import { ScrollReveal } from '@/components/scroll-reveal';
+
+const GOVERNANCE_PILLARS = [
+	'MD-70 & MD-120 Specs',
+	'UTP & UAT Validation',
+	'Least-Privilege SFTP & IAM',
+	'Post-Migration Audit Trails',
+];
 
 export function Approach() {
 	return (
 		<section id="approach" className="approach">
 			<div className="approach-inner">
 				<ScrollReveal>
-					<span className="eyebrow">03 / OUR APPROACH</span>
+					<span className="eyebrow">04 / OUR APPROACH &amp; GOVERNANCE</span>
 					<h2>Understand first.<br />Build with purpose.</h2>
 					<p>Good consulting starts with listening. We connect technical decisions to your business priorities—delivering clean code, thorough documentation, and clear communication at every step.</p>
 					<a href="#contact" className="text-link">Let’s discuss your priorities <ArrowUpRight size={18} /></a>
@@ -50,6 +57,29 @@ export function Approach() {
 							</div>
 						</li>
 					</ol>
+
+					<div className="governance-card">
+						<div className="governance-thumb">
+							<img
+								src="/images/governance-architecture.jpg"
+								width={1408}
+								height={768}
+								loading="lazy"
+								alt="Layered dark glass architecture representing quality and security governance"
+							/>
+						</div>
+						<div className="governance-body">
+							<span className="eyebrow">
+								<ShieldCheck size={14} aria-hidden="true" /> QUALITY, SECURITY &amp; AUDIT ASSURANCE
+							</span>
+							<p>Every conversion, interface, and cloud pipeline ships with testable staging checks, encrypted key-based transport, and complete handover documentation.</p>
+							<div className="governance-pills">
+								{GOVERNANCE_PILLARS.map((item) => (
+									<span key={item}>{item}</span>
+								))}
+							</div>
+						</div>
+					</div>
 				</ScrollReveal>
 			</div>
 		</section>

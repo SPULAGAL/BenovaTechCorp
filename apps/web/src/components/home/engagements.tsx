@@ -55,7 +55,7 @@ export function Engagements() {
 	return (
 		<section id="engagements" className="engagements section-rail">
 			<ScrollReveal className="section-heading">
-				<span className="eyebrow">02 / HOW WE ENGAGE</span>
+				<span className="eyebrow">03 / HOW WE ENGAGE</span>
 				<h2>Flexible support.<br /><em>Built around your team.</em></h2>
 				<p>Engage Benova for focused technical design, full-cycle conversions and integrations, or ongoing production support.</p>
 			</ScrollReveal>

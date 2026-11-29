@@ -1,7 +1,9 @@
 import type { Route } from './+types/home';
 import { seo } from '@/lib/seo';
 import { Hero, infrastructureImage } from '@/components/home/hero';
+import { MetricsStrip } from '@/components/home/metrics-strip';
 import { Expertise } from '@/components/home/expertise';
+import { Domains } from '@/components/home/domains';
 import { Engagements } from '@/components/home/engagements';
 import { Approach } from '@/components/home/approach';
 import { Faq } from '@/components/home/faq';
@@ -38,7 +40,9 @@ export default function HomePage() {
 	return (
 		<main id="main-content">
 			<Hero />
+			<MetricsStrip />
 			<Expertise />
+			<Domains />
 			<Engagements />
 			<Approach />
 			<Faq />

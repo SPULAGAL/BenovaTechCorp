@@ -28,7 +28,7 @@ export function Faq() {
 	return (
 		<section id="faq" className="faq section-rail">
 			<ScrollReveal className="faq-intro">
-				<span className="eyebrow">04 / COMMON QUESTIONS</span>
+				<span className="eyebrow">05 / COMMON QUESTIONS</span>
 				<h2>Clear answers<br /><em>before we begin.</em></h2>
 				<p>Everything you need to know about working with Benova Tech Corp on your Oracle and cloud initiatives.</p>
 			</ScrollReveal>

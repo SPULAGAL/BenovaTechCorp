@@ -32,6 +32,7 @@ export function SiteFooter() {
 				<div className="footer-col">
 					<span className="eyebrow">COMPANY</span>
 					<ul>
+						<li><a href="/#domains">Operational domains</a></li>
 						<li><a href="/#engagements">Engagement models</a></li>
 						<li><a href="/#approach">Our approach</a></li>
 						<li><a href="/#faq">Common questions</a></li>
