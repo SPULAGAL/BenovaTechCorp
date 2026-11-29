@@ -1,0 +1,10 @@
+import type { Route } from './+types/home';
+import { seo } from '@/lib/seo';
+import { Hero, infrastructureImage } from '@/components/home/hero';
+import { Expertise } from '@/components/home/expertise';
+import { Approach } from '@/components/home/approach';
+import { Contact } from '@/components/home/contact';
+export function meta({ matches, location }: Route.MetaArgs) {
+ return seo({ matches, location }, { title: 'Benova Tech Corp | Oracle & Cloud Expertise', description: 'Practical Oracle and cloud consulting from Benova Tech Corp. Explore database support, cloud migration, architecture, and ongoing technical guidance.', image: infrastructureImage, jsonLd: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Benova Tech Corp', url: 'https://benovatechcorp.com' }, { '@context': 'https://schema.org', '@type': 'Organization', name: 'Benova Tech Corp', url: 'https://benovatechcorp.com', description: 'Independent Oracle and cloud technology consulting.' }] });
+}
+export default function HomePage() { return <main><Hero/><Expertise/><Approach/><Contact/></main>; }
