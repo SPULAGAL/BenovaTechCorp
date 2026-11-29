@@ -52,7 +52,6 @@ export function Approach() {
 					</ol>
 				</ScrollReveal>
 			</div>
-			<div className="cropped-word" aria-hidden="true">Foundations.</div>
 		</section>
 	);
 }

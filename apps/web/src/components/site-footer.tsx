@@ -8,7 +8,9 @@ export function SiteFooter() {
 		<footer className="site-footer">
 			<div className="footer-grid">
 				<div className="footer-brand">
-					<strong>BENOVA TECH CORP</strong>
+					<a className="brand-logo footer-logo" href="#top" aria-label="Benova Tech Corp home">
+						<span className="logo-image" role="img" aria-label="Benova Tech Corp — Technology Solutions" />
+					</a>
 					<p>Oracle expertise. Cloud confidence. Practical engineering and advisory for mission-critical systems.</p>
 					<a
 						href={mailtoHref({ email: CONTACT_EMAIL, subject: 'Enquiry — Benova Tech Corp' })}
@@ -39,7 +41,7 @@ export function SiteFooter() {
 			</div>
 			<div className="footer-bottom">
 				<div>
-					<span>© 2026 Benova Tech Corp. All rights reserved.</span>
+					<span>© 2026 BENOVA TECH CORP. All rights reserved.</span>
 					<p className="disclaimer">
 						Independent IT consulting. Oracle and other technology names are trademarks of their respective owners.
 					</p>

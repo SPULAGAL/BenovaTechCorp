@@ -59,7 +59,7 @@
 .service summary { list-style:none; font-size:11px; display:flex; gap:12px; align-items:center; cursor:pointer; width:fit-content; }
 .service summary::-webkit-details-marker { display:none; }
 .service details[open] summary svg { transform:rotate(45deg); }
-.approach { background:var(--mint); padding-top:80px; overflow:hidden; }
+.approach { background:var(--mint); padding:80px 0; overflow:hidden; }
 .approach-inner { max-width:1250px; padding:0 6%; margin:auto; display:grid; grid-template-columns:1.2fr 1fr; gap:12%; }
 .approach h2 { font-size:57px; line-height:1.06; letter-spacing:-1px; margin:24px 0; }
 .approach p { font-size:13px; line-height:1.9; max-width:370px; }
@@ -104,7 +104,6 @@ h1,h2 { font-family: 'Manrope', sans-serif; font-weight: 700; letter-spacing: -0
 em { font-style: normal; }
 .site-header { background: #050505; color: #f8faff; height: 72px; }
 .brand-logo { display: block; flex: 0 0 auto; }
-.logo-image { display: block; width: 200px; height: 44px; background-image: url('/images/benova-logo-sprite.png'); background-repeat: no-repeat; background-position: center; background-size: contain; mix-blend-mode: screen; }
 .nav-cta { border-color: #ffffff70; }
 .nav-cta:hover { background: #0758f7; color: white; border-color: #0758f7; }
 .hero { background: #0b0d11; color: #f8faff; min-height: calc(100dvh - 92px); }
@@ -121,7 +120,6 @@ em { font-style: normal; }
 .approach { background: #e7eefb; }
 .approach h2 { color: #111a2b; }
 .process li { border-color: #9babc6; }
-.cropped-word { font-family: 'Manrope', sans-serif; font-weight: 700; color: #0758f712; }
 .site-footer strong { font-size: 20px; font-weight: 800; letter-spacing: -.7px; }
 .contact-form .form-result { color: #0758f7; }
 @media(max-width:800px) { .site-header { height: 68px; } .logo-image { width: 168px; height: 40px; } }
@@ -141,7 +139,6 @@ em { font-style: normal; }
 :root:not([data-theme='light']) .approach { background:#192335; }
 :root:not([data-theme='light']) .approach h2 { color:#f1f4f9; }
 :root:not([data-theme='light']) .process li { border-color:#52627b; }
-:root:not([data-theme='light']) .cropped-word { color:#ffffff0d; }
 :root:not([data-theme='light']) input, :root:not([data-theme='light']) select, :root:not([data-theme='light']) textarea { color:#f1f4f9; background:#161b23; }
 :root:not([data-theme='light']) input::placeholder, :root:not([data-theme='light']) textarea::placeholder { color:#aab4c3; }
 :root:not([data-theme='light']) .contact-form .form-result { color:#83acff; }
@@ -153,7 +150,6 @@ em { font-style: normal; }
  --border: 215 15% 82%; --input: 215 15% 82%; --stone: #f8f9fb; --ink: #171c25; --quiet: #5e6877; --line: #d5dae2;
 }
 :root[data-theme='light'] .site-header { background:#fff; color:#171c25; border-color:#d5dae2; }
-:root[data-theme='light'] .logo-image { background-position:left center; mix-blend-mode:multiply; }
 :root[data-theme='light'] .nav-cta { border-color:#9ba5b4; }
 :root[data-theme='light'] .theme-selector { border-color:#aab3c0; }
 :root[data-theme='light'] .theme-selector button:hover:not([aria-pressed='true']) { background:#e5eaf2; }
@@ -207,14 +203,27 @@ em { font-style: normal; }
  .nav-panel { position:static; width:100%; box-shadow:none; margin-bottom:8px; }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none!important; } }
-/* The supplied logo sheet contains two variants side by side. Show only the
-   variant that matches the selected theme, cropped to the header. */
-.logo-image { width:165px; height:64px; background-size:200% auto; background-position:right center; mix-blend-mode:screen; }
-/* Hide the divider from the source logo sheet in dark mode. */
-:root:not([data-theme='light']) .logo-image { clip-path: inset(0 0 0 8%); }
-:root[data-theme='light'] .logo-image { background-position:left center; mix-blend-mode:multiply; }
+/* Transparent single-variant logos cropped cleanly per theme (no blend-mode box). */
+.logo-image {
+ display: block;
+ width: 165px;
+ height: 64px;
+ background-image: url('/images/logo-dark.png');
+ background-repeat: no-repeat;
+ background-position: left center;
+ background-size: contain;
+ mix-blend-mode: normal;
+}
+:root:not([data-theme='light']) .logo-image { clip-path: none; }
+:root[data-theme='light'] .logo-image {
+ background-image: url('/images/logo-light.png');
+ background-position: left center;
+ mix-blend-mode: normal;
+}
+.footer-logo { width: fit-content; }
+.footer-logo .logo-image { width: 185px; height: 74px; }
 @media(max-width:800px) { .logo-image { width:150px; height:58px; } }
-@media(max-width:600px) { .logo-image { width:140px; height:54px; } }
+@media(max-width:600px) { .logo-image { width:140px; height:54px; } .approach { padding:60px 0; } }
 @media(max-width:380px) { .logo-image { width:120px; height:48px; } }
 
 /* Accessibility skip link */
