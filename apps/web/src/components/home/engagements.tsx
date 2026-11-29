@@ -6,39 +6,39 @@ const models = [
 	{
 		number: '01',
 		icon: Compass,
-		title: 'Advisory & Architecture Reviews',
-		summary: 'Targeted assessments before major database, licensing, or cloud decisions.',
-		bestFor: 'Architecture second opinions, migration readiness, and performance audits',
+		title: 'Technical Design & Advisory',
+		summary: 'Clear technical specifications, code reviews, and performance diagnostics before you build or upgrade.',
+		bestFor: '11i-to-R12 assessments, HCM Cloud mappings, and SQL/program tuning',
 		points: [
-			'Deep-dive review of current topology, risks, and bottlenecks',
-			'Actionable recommendations prioritized by impact and effort',
-			'Clear executive summary and technical roadmap for your team',
+			'Code analysis, requirement mapping, and MD-70 technical documentation',
+			'Performance bottleneck tuning and legacy FTP-to-SFTP security reviews',
+			'Practical architecture guidance bridging Oracle EBS, Fusion, and AWS',
 		],
-		serviceOption: 'Oracle Technologies',
+		serviceOption: 'Oracle EBS & Applications',
 	},
 	{
 		number: '02',
 		icon: Layers,
-		title: 'Project Delivery & Migrations',
-		summary: 'Hands-on execution for upgrades, cloud migrations, and integration milestones.',
-		bestFor: 'Oracle upgrades, OCI/cloud transitions, HA/DR builds, and automation',
+		title: 'Upgrades, Conversions & Integrations',
+		summary: 'End-to-end RICEW, OAF, OIC, and AWS engineering from build and UTP through UAT and cutover.',
+		bestFor: 'Data conversions, Workday/third-party interfaces, OTBI, and AWS pipelines',
 		points: [
-			'Structured cutover plans with dry runs and rollback checkpoints',
-			'Co-delivery alongside your internal DBAs, developers, and ops leads',
-			'Complete as-built documentation and operational runbooks',
+			'PL/SQL validation packages, Open Interfaces, APIs, and SQL*Loader pipelines',
+			'Custom OAF extensions, XML Publisher templates, and OIC-to-ATP integrations',
+			'Complete unit testing, installation docs, and migration package delivery',
 		],
-		serviceOption: 'Cloud Technologies',
+		serviceOption: 'Data Migration & Interfaces',
 	},
 	{
 		number: '03',
 		icon: ShieldCheck,
-		title: 'Ongoing Support & Optimization',
-		summary: 'Dependable fractional expertise to keep critical environments healthy.',
-		bestFor: 'Recurring tuning, patching cycles, capacity planning, and escalation backup',
+		title: 'Production Support & Enhancements',
+		summary: 'Reliable ongoing engineering to resolve defects, speed up programs, and strengthen operations.',
+		bestFor: 'R12/OAF support, recurring enhancements, and Oracle SR management',
 		points: [
-			'Scheduled health reviews, patch planning, and proactive tuning',
-			'Fast senior escalation when production issues demand answers',
-			'Continuous knowledge transfer so your internal team grows stronger',
+			'Root-cause troubleshooting and Oracle Service Request (SR) follow-up',
+			'Ongoing OAF, Workflow, and reporting enhancements for business teams',
+			'Audit-ready migration automation and knowledge transfer for internal staff',
 		],
 		serviceOption: 'Ongoing IT support',
 	},
@@ -50,7 +50,7 @@ export function Engagements() {
 			<ScrollReveal className="section-heading">
 				<span className="eyebrow">02 / HOW WE ENGAGE</span>
 				<h2>Flexible support.<br /><em>Built around your team.</em></h2>
-				<p>Engage Benova for a focused review, a critical migration, or ongoing technical guidance.</p>
+				<p>Engage Benova for focused technical design, full-cycle conversions and integrations, or ongoing production support.</p>
 			</ScrollReveal>
 			<div className="engagement-grid">
 				{models.map((model, index) => {

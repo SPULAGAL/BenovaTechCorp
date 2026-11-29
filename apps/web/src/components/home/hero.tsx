@@ -3,10 +3,10 @@ import { ArrowDown, ArrowUpRight } from 'lucide-react';
 export const infrastructureImage = '/images/hero-infrastructure.png';
 
 const CAPABILITY_PILLARS = [
-	'ORACLE DATABASE & RAC',
-	'OCI · AWS · AZURE',
-	'DATA PIPELINES & AUTOMATION',
-	'ADVISORY → MANAGED SUPPORT',
+	'ORACLE EBS R12 & FUSION CLOUD',
+	'OAF · ADF · PL/SQL · BI PUBLISHER',
+	'OIC · AWS LAMBDA · SFTP · S3',
+	'CONVERSIONS · INTERFACES · SUPPORT',
 ];
 
 export function Hero() {
@@ -14,7 +14,7 @@ export function Hero() {
 		<section className="hero" aria-labelledby="hero-title">
 			<div className="hero-topline">
 				<span className="eyebrow">
-					<span className="status-dot" /> ORACLE &amp; CLOUD CONSULTING
+					<span className="status-dot" /> 14+ YEARS OF ORACLE &amp; CLOUD EXPERTISE
 				</span>
 				<span className="eyebrow hero-ref">BUILT ON STRONG FOUNDATIONS</span>
 			</div>
@@ -26,7 +26,7 @@ export function Hero() {
 			<div className="hero-lower">
 				<div className="hero-copy">
 					<p>
-						Make your Oracle and cloud environments work better, together. Practical, senior-level expertise for resilient databases, predictable migrations, and cleaner operations.
+						Practical Oracle Applications, Fusion Cloud integration, and AWS engineering backed by 14+ years of full-lifecycle consulting—from R12 upgrades and RICEW delivery to automation and production support.
 					</p>
 					<a href="#contact" className="button button-mint">
 						Start a conversation <ArrowUpRight size={19} />
@@ -59,7 +59,7 @@ export function Hero() {
 						<span key={pillar}>{pillar}</span>
 					))}
 				</div>
-				<span>STRATEGY / IMPLEMENTATION / SUPPORT</span>
+				<span>DESIGN / DELIVERY / PRODUCTION SUPPORT</span>
 			</div>
 		</section>
 	);
