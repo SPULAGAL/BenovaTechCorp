@@ -42,16 +42,27 @@ export function headers({ loaderHeaders }: Route.HeadersArgs) {
 	return loaderHeaders;
 }
 
+const themeBootstrapScript = `(() => {
+	try {
+		const saved = localStorage.getItem('benova-theme');
+		if (saved === 'light' || saved === 'dark') {
+			document.documentElement.dataset.theme = saved;
+		}
+	} catch {}
+})();`;
+
 export function Layout({ children }: { children: React.ReactNode }) {
 	return (
 		<html lang="en" suppressHydrationWarning>
 			<head>
 				<meta charSet="utf-8" />
 				<meta name="viewport" content="width=device-width, initial-scale=1" />
+				<script dangerouslySetInnerHTML={{ __html: themeBootstrapScript }} />
 				<Meta />
 				<Links />
 			</head>
-			<body suppressHydrationWarning>
+			<body id="top" suppressHydrationWarning>
+				<a href="#main-content" className="skip-link">Skip to main content</a>
 				<div id="root">{children}</div>
 				<ScrollRestoration />
 				<Scripts />

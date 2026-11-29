@@ -1,30 +1,55 @@
-import { Database, Cloud, Settings2, Code2, Sparkles, Plus } from 'lucide-react';
+import { ArrowUpRight, Cloud, Code2, Database, Plus, Settings2, Sparkles } from 'lucide-react';
 import { services } from '@/data/services';
 import { ScrollReveal } from '@/components/scroll-reveal';
+import { selectContactService } from '@/lib/contact-events';
+
+const icons = [Database, Cloud, Settings2, Code2, Sparkles];
 
 export function Expertise() {
-	const icons = [Database, Cloud, Settings2, Code2, Sparkles];
 	return (
 		<section id="expertise" className="expertise section-rail">
 			<ScrollReveal className="section-heading">
 				<span className="eyebrow">01 / OUR EXPERTISE</span>
 				<h2>The right expertise.<br /><em>Where it matters.</em></h2>
-				<p>Focused consulting across the technologies that keep your business moving.</p>
+				<p>Focused consulting across the databases, cloud platforms, and automation that keep your business moving.</p>
 			</ScrollReveal>
 			<div className="service-list">
 				{services.map((service, i) => {
 					const Icon = icons[i];
 					return (
 						<ScrollReveal key={service.number} delay={i * 0.08}>
-							<article id={['oracle', 'cloud', 'data-integration', 'programming-automation', 'emerging-technologies'][i]} className="service">
-								<div className="service-number">{service.number}<Icon size={29} strokeWidth={1.3} /></div>
+							<article id={service.id} className="service">
+								<div className="service-number">
+									{service.number}
+									<Icon size={29} strokeWidth={1.3} aria-hidden="true" />
+								</div>
 								<div>
 									<h3>{service.title}</h3>
 									<p>{service.description}</p>
-									<div className="tags">{service.tags.map(tag => <span key={tag}>{tag}</span>)}</div>
+									<div className="tags">
+										{service.tags.map((tag) => (
+											<span key={tag}>{tag}</span>
+										))}
+									</div>
 									<details>
-										<summary>How we can help <Plus size={16} /></summary>
-										<p>{service.detail}</p>
+										<summary>
+											How we can help <Plus size={16} aria-hidden="true" />
+										</summary>
+										<div className="service-detail">
+											<p>{service.detail}</p>
+											<ul>
+												{service.deliverables.map((item) => (
+													<li key={item}>{item}</li>
+												))}
+											</ul>
+											<a
+												href="#contact"
+												className="service-cta"
+												onClick={() => selectContactService(service.optionValue)}
+											>
+												Discuss {service.title} <ArrowUpRight size={15} />
+											</a>
+										</div>
 									</details>
 								</div>
 							</article>
