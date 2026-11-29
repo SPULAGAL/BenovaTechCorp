@@ -63,6 +63,29 @@ app.disable('x-powered-by');
 app.set('trust proxy', 1);
 app.use(compression());
 app.use((request, response, next) => {
+	response.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=(), payment=(), usb=()');
+	response.setHeader('Cross-Origin-Opener-Policy', 'same-origin');
+
+	if (!isDevelopment) {
+		response.setHeader('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
+	}
+
+	if (!request.path.startsWith('/api/')) {
+		response.setHeader('X-Content-Type-Options', 'nosniff');
+		response.setHeader('X-Frame-Options', 'DENY');
+		response.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+
+		if (!isDevelopment) {
+			response.setHeader(
+				'Content-Security-Policy',
+				"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+			);
+		}
+	}
+
+	next();
+});
+app.use((request, response, next) => {
 	if (URL.canParse(request.url, REQUEST_URL_BASE)) {
 		next();
 

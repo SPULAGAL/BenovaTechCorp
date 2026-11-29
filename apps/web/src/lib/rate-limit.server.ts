@@ -59,10 +59,15 @@ export const addressBucket = (address: string | undefined): string => {
  * Never `X-Forwarded-For`: each hop appends to it, so its left-most entry is
  * whatever the visitor sent. `undefined` for a direct request (no proxy).
  */
+const firstValidIp = (candidate: string | null | undefined): string | undefined => {
+	const value = candidate?.trim();
+	return value && ipaddr.isValid(value) ? value : undefined;
+};
+
 export const clientAddress = (request: Request): string | undefined =>
-	request.headers.get('x-real-ip')?.trim()
-	|| request.headers.get('cf-connecting-ip')?.trim()
-	|| request.headers.get('x-forwarded-for')?.split(',')[0]?.trim()
+	firstValidIp(request.headers.get('x-real-ip'))
+	|| firstValidIp(request.headers.get('cf-connecting-ip'))
+	|| firstValidIp(request.headers.get('x-forwarded-for')?.split(',')[0])
 	|| undefined;
 
 /** Direct requests (no proxy) share the `unknown` bucket. */

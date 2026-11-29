@@ -2,8 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowUpRight, Check, CheckCircle2, Clock, Copy, Mail } from 'lucide-react';
 import { useFormSubmission } from '@/hooks/use-form-submission';
 import { ScrollReveal } from '@/components/scroll-reveal';
-import { services } from '@/data/services';
-import { CONTACT_EMAIL, SELECT_SERVICE_EVENT } from '@/lib/contact-events';
+import { CONTACT_EMAIL, CONTACT_SERVICE_OPTIONS, SELECT_SERVICE_EVENT } from '@/lib/contact-events';
 import { mailtoHref } from '@/lib/contact-links';
 
 class ContactSubmissionError extends Error {
@@ -33,11 +32,7 @@ async function submitEnquiry(values: Record<string, FormDataEntryValue | FormDat
 	return payload;
 }
 
-const SERVICE_OPTIONS = [
-	...services.map((s) => s.optionValue),
-	'Ongoing IT support',
-	'Something else',
-];
+const SERVICE_OPTIONS: readonly string[] = CONTACT_SERVICE_OPTIONS;
 
 export function Contact() {
 	const form = useFormSubmission({ submit: submitEnquiry });

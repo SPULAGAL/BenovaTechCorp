@@ -139,10 +139,10 @@ export const withApi = (handler: ApiHandler): ((args: ApiArgs) => Promise<Respon
  * they arrive and aborting mid-stream is what actually caps memory, so both
  * readers below go through here.
  */
-const readBodyWithinLimit = async (request: Request): Promise<Buffer> => {
+const readBodyWithinLimit = async (request: Request, maxBytes = BODY_LIMIT_BYTES): Promise<Buffer> => {
 	const declaredLength = Number(request.headers.get('content-length'));
 
-	if (Number.isFinite(declaredLength) && declaredLength > BODY_LIMIT_BYTES) {
+	if (Number.isFinite(declaredLength) && declaredLength > maxBytes) {
 		throw apiError(413, 'Request body too large');
 	}
 
@@ -168,7 +168,7 @@ const readBodyWithinLimit = async (request: Request): Promise<Buffer> => {
 
 			receivedBytes += value.byteLength;
 
-			if (receivedBytes > BODY_LIMIT_BYTES) {
+			if (receivedBytes > maxBytes) {
 				await reader.cancel();
 
 				throw apiError(413, 'Request body too large');
@@ -183,9 +183,9 @@ const readBodyWithinLimit = async (request: Request): Promise<Buffer> => {
 	return Buffer.concat(chunks);
 };
 
-/** `request.json()` with a 20MB cap — nothing else limits how much a client can send. */
-export const readJsonBody = async <T>(request: Request): Promise<T> => {
-	const body = (await readBodyWithinLimit(request)).toString('utf8');
+/** `request.json()` with a configurable byte cap (20MB default). */
+export const readJsonBody = async <T>(request: Request, maxBytes = BODY_LIMIT_BYTES): Promise<T> => {
+	const body = (await readBodyWithinLimit(request, maxBytes)).toString('utf8');
 
 	try {
 		return JSON.parse(body) as T;

@@ -1,22 +1,26 @@
 import nodemailer from 'nodemailer';
 import { z } from 'zod';
 import { apiError, json, readJsonBody, withApi } from '@/lib/api.server';
+import { CONTACT_SERVICE_OPTIONS } from '@/lib/contact-events';
 import logger from '@/lib/logger.server';
 import { clientIdentifier, createRateLimiter } from '@/lib/rate-limit.server';
 
+const MAX_CONTACT_BODY_BYTES = 16 * 1024;
 const contactLimiter = createRateLimiter({ maxRequests: 5, windowSeconds: 15 * 60 });
 
 const enquirySchema = z.object({
 	name: z.string().trim().min(1, 'Please enter your name.').max(150, 'Name must be 150 characters or fewer.'),
 	email: z.string().trim().email('Please enter a valid email address.').max(254, 'Email is too long.'),
-	service: z.string().trim().min(1, 'Please select an area of help.').max(100, 'Selection is too long.'),
+	service: z.enum(CONTACT_SERVICE_OPTIONS, { error: 'Please select a valid area of help.' }),
 	message: z
 		.string()
 		.trim()
 		.min(10, 'Please share at least 10 characters about your project.')
 		.max(4000, 'Message must be 4000 characters or fewer.'),
-	company_website: z.string().optional(),
+	company_website: z.string().max(200).optional(),
 });
+
+const sanitizeHeaderText = (value: string): string => value.replaceAll(/[\r\n\0]+/g, ' ').trim();
 
 const escapeHtml = (value: string): string =>
 	value
@@ -47,12 +51,17 @@ export const action = withApi(async ({ request }) => {
 		return apiError(405, 'Method not allowed');
 	}
 
+	const contentType = request.headers.get('content-type') ?? '';
+	if (!contentType.toLowerCase().includes('application/json')) {
+		return apiError(415, 'Unsupported media type');
+	}
+
 	const allowed = await contactLimiter(clientIdentifier(request));
 	if (!allowed) {
 		return apiError(429, 'Too many attempts. Please wait a few minutes and try again.');
 	}
 
-	const rawBody = await readJsonBody<Record<string, unknown>>(request);
+	const rawBody = await readJsonBody<Record<string, unknown>>(request, MAX_CONTACT_BODY_BYTES);
 	if (typeof rawBody.company_website === 'string' && rawBody.company_website !== '') {
 		return json({ ok: true });
 	}
@@ -76,7 +85,11 @@ export const action = withApi(async ({ request }) => {
 		return apiError(503, 'Contact service is not configured yet.');
 	}
 
-	const { name, email, service, message } = parsed.data;
+	const name = sanitizeHeaderText(parsed.data.name);
+	const service = sanitizeHeaderText(parsed.data.service);
+	const email = sanitizeHeaderText(parsed.data.email);
+	const { message } = parsed.data;
+
 	const transporter = nodemailer.createTransport({
 		host: smtp.host,
 		port: smtp.port,
