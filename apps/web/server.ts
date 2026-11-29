@@ -45,8 +45,9 @@ loadEnvIfPresent();
 process.env.NODE_ENV ??= 'production';
 
 const isDevelopment = process.env.NODE_ENV === 'development';
-const port = Number(process.env.PORT ?? 3000);
-const host = process.env.HOST ?? '0.0.0.0';
+const rawPort = process.env.PORT;
+const port: number | string = rawPort ? (/^\d+$/.test(rawPort) ? Number(rawPort) : rawPort) : 3000;
+const host = process.env.HOST;
 const serverAppEntry = path.join(appDirectory, 'server/app.ts');
 const SERVER_APP_RELOAD_DELAY_MS = 300;
 const REALTIME_PATH = '/ws';
@@ -127,9 +128,21 @@ const loadDevelopmentServerApp = async (vite: ViteDevServer): Promise<ServerApp>
 };
 
 const listen = () => {
-	httpServer.listen(port, host, () => {
-		console.log(`[server] ${isDevelopment ? 'development' : 'production'} server listening on http://localhost:${port}`);
-	});
+	const onListening = () => {
+		console.log(`[server] ${isDevelopment ? 'development' : 'production'} server listening on ${typeof port === 'string' ? port : `http://localhost:${port}`}`);
+	};
+
+	if (typeof port === 'string') {
+		httpServer.listen(port, onListening);
+		return;
+	}
+
+	if (host) {
+		httpServer.listen(port, host, onListening);
+		return;
+	}
+
+	httpServer.listen(port, onListening);
 };
 
 const serveDevelopment = async () => {
@@ -217,7 +230,16 @@ const serveProduction = async () => {
 	return async () => {};
 };
 
-const closeDependencies = isDevelopment ? await serveDevelopment() : await serveProduction();
+let closeDependencies: () => Promise<void> = async () => {};
+
+const start = async () => {
+	closeDependencies = isDevelopment ? await serveDevelopment() : await serveProduction();
+};
+
+start().catch((error) => {
+	console.error('[server] startup failed', error);
+	process.exit(1);
+});
 
 const shutdown = async () => {
 	activeServerApp?.realtime.close({ reason: 'server stopping' });

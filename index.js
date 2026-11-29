@@ -2,6 +2,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
+process.on('uncaughtException', (err) => {
+	console.error('[startup] Uncaught exception:', err);
+});
+
+process.on('unhandledRejection', (reason) => {
+	console.error('[startup] Unhandled rejection:', reason);
+});
+
 const rootDir = path.dirname(fileURLToPath(import.meta.url));
 const entryPath = path.join(rootDir, 'dist/apps/web/server-entry.mjs');
 
@@ -10,4 +18,7 @@ if (!fs.existsSync(entryPath)) {
 	process.exit(1);
 }
 
-await import(pathToFileURL(entryPath).href);
+import(pathToFileURL(entryPath).href).catch((err) => {
+	console.error('[startup] Failed to load server entry:', err);
+	process.exit(1);
+});
