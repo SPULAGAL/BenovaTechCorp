@@ -117,7 +117,7 @@ export function matchAssistantReply(input: string): AssistantReply {
 
 	if (/\b(contact|email|talk|call|enquiry|inquiry|quote|reach|speak|expert)\b/.test(normalized)) {
 		return {
-			text: 'You can send an enquiry right here in the chat or email us directly at info@benovatechcorp.com. Response Time: Within 1 Business Day.',
+			text: 'You can send an enquiry right here in the chat or email us directly at support@benovatechcorp.com. Response Time: Within 1 Business Day.',
 			suggestions: ['Oracle EBS (R12 & RICEW)', 'Oracle Fusion Cloud & OIC'],
 			actions: [
 				{ type: 'enquiry', label: 'Open quick enquiry form' },

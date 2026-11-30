@@ -28,7 +28,7 @@ export function meta({ matches, location }: Route.MetaArgs) {
 					'@type': 'Organization',
 					name: 'Benova Tech Corp',
 					url: 'https://benovatechcorp.com',
-					email: 'info@benovatechcorp.com',
+					email: 'support@benovatechcorp.com',
 					description: 'Enterprise Oracle EBS, Fusion Cloud, OIC, OAC, and Azure DevOps consulting.',
 				},
 			],

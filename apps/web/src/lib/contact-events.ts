@@ -1,4 +1,4 @@
-export const CONTACT_EMAIL = 'info@benovatechcorp.com';
+export const CONTACT_EMAIL = 'support@benovatechcorp.com';
 
 export const SELECT_SERVICE_EVENT = 'benova:select-service';
 
