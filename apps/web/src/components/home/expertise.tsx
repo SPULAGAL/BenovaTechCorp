@@ -11,8 +11,8 @@ const PLATFORM_STACK = [
 		items: ['Oracle EBS R12', 'Oracle Fusion Cloud', 'PL/SQL & SQL', 'OAF & ADF', 'Oracle Workflow & XML Publisher'],
 	},
 	{
-		group: 'ORACLE CLOUD TECHNOLOGIES',
-		items: ['Oracle Integration Cloud (OIC)', 'Oracle Analytics Cloud (OAC)', 'Oracle ATP Database', 'VBCS Extensions', 'REST & SOAP APIs'],
+		group: 'ORACLE CLOUD PLATFORMS',
+		items: ['Oracle Fusion Cloud', 'PaaS Services & VBCS', 'Oracle Integration Cloud (OIC)', 'Oracle Analytics Cloud (OAC)', 'Oracle ATP & REST/SOAP Services'],
 	},
 	{
 		group: 'DEVOPS & AUTOMATION',

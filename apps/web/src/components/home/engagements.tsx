@@ -45,10 +45,10 @@ const models = [
 ];
 
 const PIPELINE_NODES = [
-	{ label: '01 / CORE ERP', title: 'Oracle EBS R12 & RICEW' },
-	{ label: '02 / INTEGRATE', title: 'OIC · REST & SOAP APIs' },
-	{ label: '03 / AUTOMATE', title: 'Azure DevOps CI/CD' },
-	{ label: '04 / CLOUD & INSIGHTS', title: 'Fusion Cloud & OAC' },
+	{ label: '01 / CORE APPLICATIONS', title: 'Oracle EBS R12 & Custom Solutions' },
+	{ label: '02 / INTEGRATION LAYER', title: 'OIC • REST APIs • SOAP Services' },
+	{ label: '03 / CLOUD PLATFORMS', title: 'Oracle Fusion Cloud • PaaS Services' },
+	{ label: '04 / ANALYTICS & REPORTING', title: 'Oracle Analytics Cloud (OAC)' },
 ];
 
 export function Engagements() {
@@ -63,15 +63,15 @@ export function Engagements() {
 			<ScrollReveal delay={0.08} className="integration-showcase">
 				<div className="integration-visual">
 					<img
-						src="/images/cloud-integration.jpg"
+						src="/images/oracle-architecture-flow.jpg"
 						width={1408}
 						height={768}
 						loading="lazy"
-						alt="Connected cloud infrastructure nodes with glowing blue data pathways"
+						alt="Four-stage Oracle architecture flow connecting core applications, integration layer, cloud platforms, and analytics"
 					/>
 					<div className="integration-overlay">
-						<span className="eyebrow"><span className="status-dot is-live" /> CONNECTED ORACLE, INTEGRATION &amp; DEVOPS FLOW</span>
-						<div className="pipeline-track" aria-label="Oracle EBS to Fusion Cloud, OIC, Azure DevOps, and OAC architecture flow">
+						<span className="eyebrow"><span className="status-dot is-live" /> CONNECTED ORACLE ARCHITECTURE FLOW</span>
+						<div className="pipeline-track" aria-label="Oracle EBS R12 to OIC integration layer, Oracle Fusion Cloud and PaaS, and Oracle Analytics Cloud flow">
 							{PIPELINE_NODES.map((node, idx) => (
 								<div key={node.label} className="pipeline-step">
 									<div className="pipeline-node">

@@ -38,9 +38,9 @@ const TOPICS: KnowledgeTopic[] = [
 	},
 	{
 		id: 'fusion-oic',
-		keywords: ['fusion', 'oic', 'atp', 'vbcs', 'cloud', 'migration', 'extension', 'rest', 'soap'],
+		keywords: ['fusion', 'oic', 'paas', 'atp', 'vbcs', 'cloud', 'migration', 'extension', 'rest', 'soap'],
 		reply: {
-			text: 'Our Oracle Fusion Cloud & OIC practice helps modernize business processes and connect systems across your enterprise—covering Oracle Fusion Applications, Oracle Integration Cloud (OIC), Oracle ATP Database, REST & SOAP Integrations, Application Extensions, and Cloud Migration Services.',
+			text: 'Our Oracle Fusion Cloud & OIC practice connects your Core Applications (EBS R12) through an Integration Layer (OIC, REST APIs, SOAP Services) to Cloud Platforms (Oracle Fusion Cloud & PaaS Services, ATP, VBCS) and Oracle Analytics Cloud (OAC).',
 			suggestions: ['Oracle Analytics Cloud (OAC)', 'Azure DevOps & CI/CD', 'Send an enquiry'],
 			actions: [
 				{ type: 'section', label: 'View Fusion Cloud & OIC', href: '/#cloud' },
