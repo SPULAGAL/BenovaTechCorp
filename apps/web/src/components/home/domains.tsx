@@ -5,35 +5,35 @@ import { selectContactService } from '@/lib/contact-events';
 const DOMAINS = [
 	{
 		icon: Boxes,
-		tag: 'LOGISTICS & SUPPLY CHAIN',
-		title: 'Order, Inventory & Partner Data Flows',
-		description: 'Keep order management, inventory operations, and external partner feeds synchronized without manual bottlenecks.',
-		capabilities: ['Oracle Order Management & Inventory', 'Automated order-status & SFTP feeds', 'XML Publisher & matrix reporting'],
-		serviceOption: 'Data Migration & Interfaces',
+		tag: 'SUPPLY CHAIN & LOGISTICS',
+		title: 'Order, Inventory & Partner Integrations',
+		description: 'Keep order management, inventory operations, and external partner feeds synchronized through resilient REST/SOAP APIs and OIC.',
+		capabilities: ['Oracle EBS Order Management & Inventory', 'REST, SOAP & SFTP partner exchanges', 'BI/XML Publisher & OAC operational reporting'],
+		serviceOption: 'Enterprise Integration',
 	},
 	{
 		icon: Users,
-		tag: 'ENTERPRISE HR & WORKFORCE',
-		title: 'HRMS, Payroll & HCM Cloud Sync',
-		description: 'Bridge legacy HR systems, Workday payroll feeds, Oracle EBS HRMS, and Oracle Fusion HCM Cloud accurately.',
-		capabilities: ['HRMS, iRecruitment & Talent suites', 'Workday inbound employee/payroll interfaces', 'HCM Cloud OTBI & OIC-to-ATP loads'],
-		serviceOption: 'Cloud & AWS Engineering',
+		tag: 'HRMS & FUSION WORKFORCE',
+		title: 'HRMS, Payroll & Fusion HCM Cloud',
+		description: 'Connect HR and payroll systems with Oracle EBS HRMS and Oracle Fusion Cloud using validated conversions, OTBI, and OIC.',
+		capabilities: ['HRMS, iRecruitment & Talent suites', 'Third-party HR/payroll inbound interfaces', 'Fusion HCM OTBI, OAC & OIC orchestration'],
+		serviceOption: 'Oracle Cloud Solutions',
 	},
 	{
 		icon: Briefcase,
-		tag: 'PROJECTS & FINANCE TOUCHPOINTS',
-		title: 'Conversions, Accounting & Audit Readiness',
-		description: 'Protect data integrity across multi-instance conversions, project accounting, and post-production audit trails.',
-		capabilities: ['Oracle Projects & GL/AP/AR/FA/PO links', '11i-to-R12 & R12-to-Cloud conversions', 'Automated migration tracking & CSV audits'],
-		serviceOption: 'Oracle EBS & Applications',
+		tag: 'PROJECTS, FINANCE & MIGRATIONS',
+		title: 'Upgrades, Accounting & Data Transformation',
+		description: 'Execute smooth 11i-to-R12 upgrades, data conversions, and project accounting workflows with clean audit trails.',
+		capabilities: ['Oracle Projects & Financials (GL/AP/AR/FA/PO)', 'RICEW development & high-volume conversions', 'Data migration, mapping & reconciliation'],
+		serviceOption: 'Oracle E-Business Suite (EBS)',
 	},
 	{
 		icon: Server,
-		tag: 'ENTERPRISE OPERATIONS & CLOUD',
-		title: 'High-Reliability Support & Modernization',
-		description: 'Stabilize production ERP workloads while extending core systems cleanly into AWS serverless and secure SFTP.',
-		capabilities: ['OAF/ADF support & SQL performance tuning', 'AWS Transfer Family, S3, EC2 & Lambda', 'Oracle SR triage & root-cause fixes'],
-		serviceOption: 'Ongoing IT support',
+		tag: 'DEVOPS & MANAGED OPERATIONS',
+		title: 'Azure DevOps CI/CD & Managed AMS',
+		description: 'Accelerate release quality with Git workflows, automated testing, and dependable EBS & Cloud production support.',
+		capabilities: ['Azure DevOps CI/CD & release management', 'Test automation & version control governance', '24x5/AMS production support & tuning'],
+		serviceOption: 'Managed Support & AMS',
 	},
 ];
 
@@ -43,7 +43,7 @@ export function Domains() {
 			<ScrollReveal className="section-heading">
 				<span className="eyebrow">02 / OPERATIONAL DOMAINS</span>
 				<h2>Built for complex<br /><em>enterprise workflows.</em></h2>
-				<p>Domain-tested Oracle and cloud delivery across supply chain, workforce systems, project accounting, and core infrastructure.</p>
+				<p>Delivering reliable Oracle EBS, Fusion Cloud, OIC, OAC, and DevOps solutions across core business functions.</p>
 			</ScrollReveal>
 
 			<ScrollReveal delay={0.08} className="visual-exhibit">
@@ -59,7 +59,7 @@ export function Domains() {
 					</div>
 					<figcaption className="exhibit-caption">
 						<span className="eyebrow"><span className="status-dot is-live" /> ENTERPRISE WORKFLOW ALIGNMENT</span>
-						<span>SUPPLY CHAIN · WORKFORCE · PROJECTS · CLOUD OPS</span>
+						<span>SUPPLY CHAIN · WORKFORCE · FINANCE · DEVOPS</span>
 					</figcaption>
 				</figure>
 			</ScrollReveal>

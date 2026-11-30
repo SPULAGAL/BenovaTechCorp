@@ -3,24 +3,24 @@ import { ScrollReveal } from '@/components/scroll-reveal';
 
 const faqs = [
 	{
-		question: 'Which Oracle applications and modules do you specialize in?',
-		answer: 'We specialize in hands-on Oracle technical consulting across Oracle EBS (11i and R12) and Oracle Fusion / HCM Cloud—covering HRMS, iRecruitment & Talent, Oracle Projects, Inventory, Order Management, Oracle Alerts, and System Administration, plus Financials integration touchpoints (GL, AP, AR, FA, PO).',
+		question: 'What Oracle EBS and Oracle Cloud services do you provide?',
+		answer: 'We provide end-to-end consulting across Oracle E-Business Suite (EBS R12 & 11i) and Oracle Fusion Cloud—covering Production Support & AMS, custom RICEW development, performance tuning, upgrades and migrations, Oracle Integration Cloud (OIC), Oracle Analytics Cloud (OAC), and managed cloud services.',
 	},
 	{
-		question: 'What types of technical development and reporting do you deliver?',
-		answer: 'We handle full RICEW / CEMLI delivery: PL/SQL packages and conversions, Inbound/Outbound Open Interfaces and APIs, OAF and ADF customizations, Oracle Workflow notifications, and BI/XML Publisher reports (including data templates, XML bursting, and multilingual layouts).',
+		question: 'How do you support DevOps and automation for enterprise teams?',
+		answer: 'We implement Azure DevOps workflows tailored to your delivery teams, including CI/CD pipeline setup, Git version control integration, structured release management, and automated testing to speed up deployments and improve release reliability.',
 	},
 	{
-		question: 'Can you integrate Oracle with third-party platforms or AWS?',
-		answer: 'Yes. We build both Oracle Integration Cloud (OIC) outbound flows to ATP and third-party interfaces (such as automated Workday HR/payroll feeds into Oracle EBS), as well as AWS integrations using AWS Transfer Family (SFTP), S3, EC2, IAM policies, Node.js Lambda functions, and conversational interfaces.',
+		question: 'Can you integrate Oracle with third-party applications and external APIs?',
+		answer: 'Yes. We design and build REST & SOAP integrations, custom APIs, Oracle Integration Cloud (OIC) flows, and validated data migration pipelines connecting Oracle EBS and Fusion Cloud with external HR, payroll, logistics, and SaaS platforms.',
 	},
 	{
-		question: 'Do you provide documentation, testing, and production support?',
-		answer: 'Yes. Every deliverable includes technical and migration documentation (such as MD-70, MD-120, UTP, and installation guides), unit and UAT support, SQL/program performance tuning, and ongoing production support including Oracle SR coordination.',
+		question: 'Do you provide documentation, testing, and ongoing AMS support?',
+		answer: 'Yes. Every engagement includes clear technical and functional documentation (such as MD-70, MD-120, and UTP), unit and UAT validation, SQL/concurrent program tuning, and ongoing AMS production support including Oracle SR coordination.',
 	},
 	{
 		question: 'How quickly can we get started?',
-		answer: 'After you submit an enquiry, we typically respond within one business day to schedule an introductory discovery call, review your requirements, and align on scope and next steps.',
+		answer: 'After you submit an enquiry, we typically respond within one business day to schedule an introductory discovery call, review your environment, and align on scope and next steps.',
 	},
 ];
 
@@ -30,7 +30,7 @@ export function Faq() {
 			<ScrollReveal className="faq-intro">
 				<span className="eyebrow">05 / COMMON QUESTIONS</span>
 				<h2>Clear answers<br /><em>before we begin.</em></h2>
-				<p>Everything you need to know about working with Benova Tech Corp on your Oracle and cloud initiatives.</p>
+				<p>Everything you need to know about working with Benova Tech Corp on your Oracle, Cloud, Integration, and DevOps initiatives.</p>
 			</ScrollReveal>
 			<div className="faq-list">
 				{faqs.map((item, index) => (

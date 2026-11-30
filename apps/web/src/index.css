@@ -28,7 +28,7 @@
 .hero h1 { font-size:clamp(64px,7.6vw,112px); letter-spacing:-2.8px; line-height:1.03; margin:42px 0 0; position:relative; z-index:1; }
 .hero h1 em { color:#afc5a6; }
 .hero-lower { display:grid; grid-template-columns: .87fr 1.13fr; gap:9%; margin-top:20px; align-items:start; }
-.hero-copy { padding-top:25px; max-width:370px; }
+.hero-copy { padding-top:25px; max-width:440px; }
 .hero-copy p { color:#c3d1c3; font-size:15px; line-height:1.85; margin-bottom:26px; }
 .button { display:inline-flex; align-items:center; justify-content:space-between; gap:30px; min-height:50px; padding:15px 22px; font-size:12px; font-weight:600; border:0; cursor:pointer; transition:transform .18s ease-out,background .18s ease-out; }
 .button:hover { transform:translateY(-2px); }
@@ -240,7 +240,8 @@ em { font-style: normal; }
 }
 .skip-link:focus { left: 16px; }
 
-/* Hero capability strip */
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 26px; }
+.hero-secondary-link { margin: 0; font-size: 12px; font-weight: 600; }
 .hero-bottom { gap: 16px 24px; align-items: center; }
 .hero-pillars { display: flex; flex-wrap: wrap; gap: 10px 22px; }
 .hero-pillars span { position: relative; }

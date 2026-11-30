@@ -2,30 +2,30 @@ import { ScrollReveal } from '@/components/scroll-reveal';
 
 const HIGHLIGHTS = [
 	{
-		value: 'Oracle EBS & Cloud',
-		label: 'Proven Enterprise Delivery',
-		detail: 'EBS 11i, Release 12 & Fusion Cloud expertise',
+		value: 'Oracle EBS',
+		label: 'Production Support & RICEW',
+		detail: 'R12 AMS, tuning, upgrades & enhancements',
 	},
 	{
-		value: 'Full Lifecycle',
-		label: 'MD-70 to Production Support',
-		detail: 'Requirements, UTP, UAT & Oracle SR resolution',
+		value: 'Fusion Cloud',
+		label: 'Implementations & Modernization',
+		detail: 'End-to-end rollout & managed cloud services',
 	},
 	{
-		value: 'RICEW & OIC',
-		label: 'Conversions, Interfaces & Extensions',
-		detail: 'OAF, ADF, PL/SQL, BI Publisher & ATP flows',
+		value: 'OIC & OAC',
+		label: 'Integration & Analytics Cloud',
+		detail: 'REST/SOAP APIs, OTBI & enterprise insights',
 	},
 	{
-		value: 'AWS & SFTP',
-		label: 'Secure Cloud & Serverless Pipelines',
-		detail: 'Transfer Family, S3, EC2, IAM & Lambda',
+		value: 'Azure DevOps',
+		label: 'CI/CD & Release Automation',
+		detail: 'Git workflows, pipelines & test automation',
 	},
 ];
 
 export function MetricsStrip() {
 	return (
-		<section className="metrics-strip" aria-label="Core credentials">
+		<section className="metrics-strip" aria-label="Core capabilities">
 			<div className="metrics-grid">
 				{HIGHLIGHTS.map((item, idx) => (
 					<ScrollReveal key={item.value} delay={idx * 0.06} className="metric-card">

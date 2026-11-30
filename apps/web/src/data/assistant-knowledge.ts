@@ -15,82 +15,73 @@ type KnowledgeTopic = {
 };
 
 export const INITIAL_SUGGESTIONS = [
-	'Oracle EBS & R12',
-	'Fusion Cloud & OIC',
-	'Data Migrations',
-	'AWS & Automation',
-	'Engagement Models',
+	'Oracle EBS & RICEW',
+	'Oracle Cloud, OIC & OAC',
+	'Azure DevOps & CI/CD',
+	'Enterprise Integration & APIs',
+	'Engagement & AMS Support',
 	'Send an enquiry',
 ];
 
 const TOPICS: KnowledgeTopic[] = [
 	{
 		id: 'oracle-ebs',
-		keywords: ['oracle', 'ebs', 'r12', '11i', 'oaf', 'adf', 'workflow', 'xml', 'publisher', 'bi', 'bursting', 'ricew', 'cemli', 'hrms', 'irecruitment', 'projects', 'inventory', 'order management', 'sr', 'alert'],
+		keywords: ['oracle', 'ebs', 'r12', '11i', 'ams', 'ricew', 'oaf', 'adf', 'workflow', 'xml', 'publisher', 'bi', 'tuning', 'upgrade', 'enhancement', 'sr'],
 		reply: {
-			text: 'Benova Tech Corp delivers Oracle Applications technical consulting across Oracle EBS 11i and R12—including HRMS, iRecruitment, Projects, Inventory, Order Management, and Financials touchpoints. We deliver RICEW components, custom OAF/ADF extensions, Oracle Workflow, BI/XML Publisher (including XML bursting and multilingual layouts), SQL/program performance tuning, and Oracle SR follow-up.',
-			suggestions: ['11i to R12 & Data Conversions', 'Engagement Models', 'Send an enquiry'],
+			text: 'We deliver full-lifecycle Oracle E-Business Suite (EBS) consulting—covering Production Support & AMS, Custom Development (RICEW), Performance Tuning, 11i-to-R12 Upgrades & Migrations, Technical & Functional Enhancements, and Integration Development.',
+			suggestions: ['Oracle Cloud, OIC & OAC', 'Enterprise Integration & APIs', 'Send an enquiry'],
 			actions: [
-				{ type: 'section', label: 'View Oracle EBS details', href: '/#oracle' },
-				{ type: 'enquiry', label: 'Enquire about Oracle EBS', prefillService: 'Oracle EBS & Applications' },
+				{ type: 'section', label: 'View Oracle EBS services', href: '/#oracle' },
+				{ type: 'enquiry', label: 'Enquire about Oracle EBS', prefillService: 'Oracle E-Business Suite (EBS)' },
 			],
 		},
 	},
 	{
-		id: 'fusion-cloud',
-		keywords: ['fusion', 'hcm', 'otbi', 'oic', 'atp', 'cloud', 'integration cloud', 'autonomous'],
+		id: 'oracle-cloud',
+		keywords: ['cloud', 'fusion', 'oic', 'oac', 'analytics', 'otbi', 'atp', 'modernization', 'managed'],
 		reply: {
-			text: 'We support Oracle Fusion / HCM Cloud reporting and integrations—building custom OTBI queries and reports, mapping R12 data to Cloud structures, and developing OIC outbound integrations that load OTBI XML data cleanly into Autonomous Transaction Processing (ATP).',
-			suggestions: ['Data Migrations', 'AWS & Automation', 'Send an enquiry'],
+			text: 'Our Oracle Cloud Solutions practice covers Oracle Fusion Cloud Implementation, Oracle Integration Cloud (OIC), Oracle Analytics Cloud (OAC), Cloud Migration & Modernization, and Managed Cloud Services.',
+			suggestions: ['Azure DevOps & CI/CD', 'Enterprise Integration & APIs', 'Send an enquiry'],
 			actions: [
-				{ type: 'section', label: 'View Cloud & AWS details', href: '/#cloud' },
-				{ type: 'enquiry', label: 'Enquire about Fusion / Cloud', prefillService: 'Cloud & AWS Engineering' },
+				{ type: 'section', label: 'View Oracle Cloud Solutions', href: '/#cloud' },
+				{ type: 'enquiry', label: 'Enquire about Oracle Cloud', prefillService: 'Oracle Cloud Solutions' },
 			],
 		},
 	},
 	{
-		id: 'migrations',
-		keywords: ['migration', 'conversion', 'interface', 'inbound', 'outbound', 'api', 'loader', 'sql*loader', 'workday', 'payroll', 'third-party', 'third party', 'data'],
+		id: 'devops',
+		keywords: ['devops', 'azure', 'ci/cd', 'cicd', 'pipeline', 'git', 'release', 'test automation', 'automation'],
 		reply: {
-			text: 'We design and build high-volume 11i-to-R12 and R12-to-HCM Cloud conversions alongside scheduled inbound/outbound interfaces (such as automated Workday HR/payroll feeds into Oracle EBS). Our pipelines use PL/SQL validation packages, Open Interfaces, Oracle APIs, and SQL*Loader with staging validation, error logs, and file archiving.',
-			suggestions: ['Oracle EBS & R12', 'AWS & Automation', 'Send an enquiry'],
+			text: 'We help enterprise teams modernize delivery through DevOps & Automation: Azure DevOps Implementation, CI/CD Pipeline Setup, Version Control & Git Integration, Release Management, and Test Automation.',
+			suggestions: ['Oracle EBS & RICEW', 'Oracle Cloud, OIC & OAC', 'Send an enquiry'],
 			actions: [
-				{ type: 'section', label: 'View Migration & Interfaces', href: '/#data-integration' },
-				{ type: 'enquiry', label: 'Discuss a migration', prefillService: 'Data Migration & Interfaces' },
+				{ type: 'section', label: 'View DevOps & Automation', href: '/#devops-automation' },
+				{ type: 'enquiry', label: 'Enquire about Azure DevOps', prefillService: 'DevOps & Automation' },
 			],
 		},
 	},
 	{
-		id: 'aws-automation',
-		keywords: ['aws', 's3', 'lambda', 'ec2', 'iam', 'transfer family', 'sftp', 'ftp', 'shell', 'script', 'java', 'node', 'alexa', 'voice', 'automation', 'audit', 'plsql', 'pl/sql'],
+		id: 'integration',
+		keywords: ['integration', 'api', 'rest', 'soap', 'third-party', 'third party', 'migration', 'transformation', 'data', 'workday', 'aws', 'sftp'],
 		reply: {
-			text: 'Our cloud & automation engineering covers AWS Transfer Family (key-authenticated SFTP), S3 buckets, EC2 instances, IAM roles/policies, Node.js AWS Lambda functions, and Alexa Skill integrations—plus PL/SQL packages, Core Java, Unix shell scripting, plain-FTP-to-SFTP upgrades, and custom post-production migration audit tools.',
-			suggestions: ['Fusion Cloud & OIC', 'Engagement Models', 'Send an enquiry'],
+			text: 'Our Enterprise Integration services cover API Development, REST & SOAP Integrations, Third-Party System Integrations, and Data Migration & Transformation—connecting Oracle EBS, Fusion Cloud, and external platforms cleanly.',
+			suggestions: ['Oracle Cloud, OIC & OAC', 'Azure DevOps & CI/CD', 'Send an enquiry'],
 			actions: [
-				{ type: 'section', label: 'View Automation details', href: '/#programming-automation' },
-				{ type: 'enquiry', label: 'Enquire about AWS / Automation', prefillService: 'Programming & Automation' },
+				{ type: 'section', label: 'View Enterprise Integration', href: '/#enterprise-integration' },
+				{ type: 'enquiry', label: 'Discuss an integration', prefillService: 'Enterprise Integration' },
 			],
 		},
 	},
 	{
 		id: 'engagements',
-		keywords: ['engage', 'engagement', 'model', 'support', 'retainer', 'advisory', 'pricing', 'cost', 'quote', 'hire', 'start', 'how', 'process', 'md-70', 'md70', 'utp', 'uat', 'documentation'],
+		keywords: ['engage', 'engagement', 'model', 'support', 'retainer', 'advisory', 'pricing', 'cost', 'quote', 'hire', 'start', 'how', 'md-70', 'utp', 'uat'],
 		reply: {
-			text: 'You can engage Benova in three ways: (1) Technical Design & Advisory (code analysis, MD-70 specs, tuning), (2) Upgrades, Conversions & Integrations (full build, UTP, UAT, cutover), or (3) Production Support & Enhancements (ongoing fixes, OAF/report enhancements, and Oracle SR handling). We typically respond within 1 business day.',
-			suggestions: ['Oracle EBS & R12', 'Security & NDA', 'Send an enquiry'],
+			text: 'You can engage Benova across three flexible models: (1) Consulting & Advisory, (2) Implementation, Upgrades & Integration, or (3) Production Support & Managed Services (AMS). We typically respond within 1 business day.',
+			suggestions: ['Oracle EBS & RICEW', 'Oracle Cloud, OIC & OAC', 'Send an enquiry'],
 			actions: [
 				{ type: 'section', label: 'Compare engagement models', href: '/#engagements' },
-				{ type: 'enquiry', label: 'Request a discovery call', prefillService: 'Ongoing IT support' },
+				{ type: 'enquiry', label: 'Talk to an Expert', prefillService: 'Managed Support & AMS' },
 			],
-		},
-	},
-	{
-		id: 'security',
-		keywords: ['security', 'nda', 'vpn', 'bastion', 'access', 'private', 'compliance'],
-		reply: {
-			text: 'We work under mutual NDA, follow least-privilege access inside your VPN or bastion controls, and include full technical/migration documentation (MD-70, MD-120, UTP, and installation guides) with clean audit trails.',
-			suggestions: ['Engagement Models', 'Send an enquiry'],
-			actions: [{ type: 'section', label: 'Read FAQ', href: '/#faq' }],
 		},
 	},
 ];
@@ -100,22 +91,22 @@ export function matchAssistantReply(input: string): AssistantReply {
 
 	if (!normalized) {
 		return {
-			text: 'Please share a question or pick one of the topics below to explore our Oracle EBS, Fusion Cloud, and AWS capabilities.',
+			text: 'Please ask a question or pick one of the topics below to explore our Oracle EBS, Fusion Cloud, OIC, OAC, and Azure DevOps services.',
 			suggestions: INITIAL_SUGGESTIONS,
 		};
 	}
 
 	if (/\b(hi|hello|hey|greetings|good morning|good afternoon|good evening)\b/.test(normalized)) {
 		return {
-			text: 'Hello! Welcome to Benova Tech Corp. I can help you explore our Oracle EBS, Fusion Cloud, data migration, and AWS capabilities—or help you send an enquiry directly to our team.',
+			text: 'Hello! Welcome to Benova Tech Corp—your trusted Oracle & Cloud transformation partner. How can I help you today?',
 			suggestions: INITIAL_SUGGESTIONS,
 		};
 	}
 
-	if (/\b(contact|email|talk|call|enquiry|inquiry|quote|reach|speak)\b/.test(normalized)) {
+	if (/\b(contact|email|talk|call|enquiry|inquiry|quote|reach|speak|expert)\b/.test(normalized)) {
 		return {
-			text: 'You can send an enquiry right here in the chat or reach us directly at info@benovatechcorp.com. We typically reply within 1 business day.',
-			suggestions: ['Oracle EBS & R12', 'Engagement Models'],
+			text: 'You can send an enquiry right here in the chat or email us directly at info@benovatechcorp.com. We typically respond within 1 business day.',
+			suggestions: ['Oracle EBS & RICEW', 'Oracle Cloud, OIC & OAC'],
 			actions: [
 				{ type: 'enquiry', label: 'Open quick enquiry form' },
 				{ type: 'section', label: 'Go to Contact section', href: '/#contact' },
@@ -145,7 +136,7 @@ export function matchAssistantReply(input: string): AssistantReply {
 	}
 
 	return {
-		text: 'We specialize in Oracle EBS R12 (OAF, ADF, Workflow, BI/XML Publisher, PL/SQL), Fusion / HCM Cloud (OTBI, OIC, ATP), high-volume conversions & interfaces, and AWS integrations (Lambda, S3, Transfer Family SFTP, EC2). Would you like to explore one of those areas or send us your project details?',
+		text: 'We specialize in Oracle E-Business Suite (EBS), Oracle Fusion Cloud, Oracle Integration Cloud (OIC), Oracle Analytics Cloud (OAC), Azure DevOps, and Enterprise Integration. Pick a topic below or send us an enquiry.',
 		suggestions: INITIAL_SUGGESTIONS,
 		actions: [{ type: 'enquiry', label: 'Send an enquiry' }],
 	};

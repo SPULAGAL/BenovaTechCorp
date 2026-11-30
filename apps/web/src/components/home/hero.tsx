@@ -4,10 +4,10 @@ import { ArrowDown, ArrowUpRight } from 'lucide-react';
 export const infrastructureImage = '/images/hero-infrastructure.png';
 
 const CAPABILITY_PILLARS = [
-	'ORACLE EBS R12 & FUSION CLOUD',
-	'OAF · ADF · PL/SQL · BI PUBLISHER',
-	'OIC · AWS LAMBDA · SFTP · S3',
-	'CONVERSIONS · INTERFACES · SUPPORT',
+	'ORACLE EBS R12 & RICEW',
+	'ORACLE FUSION CLOUD',
+	'AZURE DEVOPS & CI/CD',
+	'OIC & OAC ANALYTICS',
 ];
 
 export function Hero() {
@@ -20,12 +20,12 @@ export function Hero() {
 				<span className="eyebrow">
 					<span className="status-dot is-live" /> ORACLE &amp; CLOUD CONSULTING
 				</span>
-				<span className="eyebrow hero-ref">BUILT ON STRONG FOUNDATIONS</span>
+				<span className="eyebrow hero-ref">YOUR TRUSTED ORACLE &amp; CLOUD TRANSFORMATION PARTNER</span>
 			</div>
 			<h1 id="hero-title">
-				Complex technology.
+				Oracle Expertise.
 				<br />
-				<em>Clear direction.</em>
+				<em>Cloud Innovation.</em>
 			</h1>
 			<div className="hero-lower">
 				<motion.div
@@ -35,14 +35,16 @@ export function Hero() {
 					transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
 				>
 					<p>
-						Practical Oracle Applications, Fusion Cloud integration, and AWS engineering across the full project lifecycle—from R12 upgrades and RICEW delivery to automation and production support.
+						Delivering Oracle EBS Support, Oracle Fusion Cloud Solutions, Azure DevOps Implementation, OIC Integrations, and OAC Analytics to accelerate your business transformation.
 					</p>
-					<a href="#contact" className="button button-mint">
-						Start a conversation <ArrowUpRight size={19} />
-					</a>
-					<a href="#expertise" className="explore-link">
-						Explore our expertise <ArrowDown size={16} />
-					</a>
+					<div className="hero-actions">
+						<a href="#contact" className="button button-mint">
+							Talk to an Expert <ArrowUpRight size={19} />
+						</a>
+						<a href="#expertise" className="explore-link hero-secondary-link">
+							Get Started <ArrowDown size={16} />
+						</a>
+					</div>
 				</motion.div>
 				<motion.figure
 					className="infrastructure"
@@ -51,8 +53,8 @@ export function Hero() {
 					transition={{ duration: 0.65, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
 				>
 					<div className="exhibit-label">
-						<span>01 / THE FOUNDATION</span>
-						<span>ORACLE → CLOUD</span>
+						<span>01 / TRANSFORMING ORACLE &amp; CLOUD INTO BUSINESS VALUE</span>
+						<span>EBS → CLOUD</span>
 					</div>
 					<div className="exhibit-frame">
 						<img
@@ -64,7 +66,7 @@ export function Hero() {
 						/>
 					</div>
 					<figcaption>
-						<span className="status-dot is-live" /> Reliable at the core. Ready for what’s next.
+						<span className="status-dot is-live" /> From EBS support to cloud transformation.
 					</figcaption>
 					<span className="image-cross" aria-hidden="true">+</span>
 				</motion.figure>
@@ -80,7 +82,7 @@ export function Hero() {
 						<span key={pillar}>{pillar}</span>
 					))}
 				</div>
-				<span>DESIGN / DELIVERY / PRODUCTION SUPPORT</span>
+				<span>SUPPORT / ENHANCEMENTS / INTEGRATIONS</span>
 			</motion.div>
 		</section>
 	);

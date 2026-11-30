@@ -11,7 +11,7 @@ export function SiteFooter() {
 					<a className="brand-logo footer-logo" href="#top" aria-label="Benova Tech Corp home">
 						<span className="logo-image" role="img" aria-label="Benova Tech Corp — Technology Solutions" />
 					</a>
-					<p>Oracle expertise. Cloud confidence. Practical engineering and advisory for mission-critical systems.</p>
+					<p>Your Trusted Oracle &amp; Cloud Transformation Partner. Delivering Oracle EBS, Fusion Cloud, Azure DevOps, OIC, and OAC solutions.</p>
 					<a
 						href={mailtoHref({ email: CONTACT_EMAIL, subject: 'Enquiry — Benova Tech Corp' })}
 						className="footer-email"

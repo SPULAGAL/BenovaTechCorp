@@ -1,26 +1,26 @@
-import { ArrowUpRight, Cloud, Code2, Database, Plus, Settings2, Sparkles } from 'lucide-react';
+import { ArrowUpRight, Cloud, Code2, Database, Network, Plus } from 'lucide-react';
 import { services } from '@/data/services';
 import { ScrollReveal } from '@/components/scroll-reveal';
 import { selectContactService } from '@/lib/contact-events';
 
-const icons = [Database, Cloud, Settings2, Code2, Sparkles];
+const icons = [Database, Cloud, Code2, Network];
 
 const PLATFORM_STACK = [
 	{
-		group: 'ORACLE APPLICATIONS',
-		items: ['Oracle EBS R12 / 11i', 'HRMS & iRecruitment', 'Oracle Projects', 'Order Management & Inventory', 'Oracle Alerts & SysAdmin'],
+		group: 'ORACLE EBS & CORE',
+		items: ['Oracle EBS R12 & 11i', 'Production Support & AMS', 'RICEW Customizations', 'OAF, ADF & Oracle Workflow', 'BI / XML Publisher & PL/SQL'],
 	},
 	{
-		group: 'EXTENSIONS & REPORTING',
-		items: ['OAF & ADF', 'Oracle Workflow', 'BI / XML Publisher', 'XML Bursting', 'HCM Cloud OTBI'],
+		group: 'ORACLE CLOUD SOLUTIONS',
+		items: ['Oracle Fusion Cloud', 'Oracle Integration Cloud (OIC)', 'Oracle Analytics Cloud (OAC)', 'HCM Cloud & OTBI', 'Managed Cloud Services'],
 	},
 	{
-		group: 'CLOUD & INTEGRATION',
-		items: ['OIC & ATP', 'AWS Transfer Family (SFTP)', 'AWS Lambda & S3', 'EC2 & IAM Policies', 'Workday & Open APIs'],
+		group: 'DEVOPS & AUTOMATION',
+		items: ['Azure DevOps', 'CI/CD Pipeline Setup', 'Git Version Control', 'Release Management', 'Test Automation'],
 	},
 	{
-		group: 'CODE & GOVERNANCE',
-		items: ['SQL & PL/SQL', 'SQL*Loader', 'Core Java & Node.js', 'Unix Shell Scripting', 'MD-70 / UTP / Oracle SRs'],
+		group: 'ENTERPRISE INTEGRATION',
+		items: ['REST & SOAP APIs', 'Third-Party Integrations', 'Data Migration & Mapping', 'AWS S3, Lambda & SFTP', 'Performance Tuning & SRs'],
 	},
 ];
 
@@ -28,9 +28,9 @@ export function Expertise() {
 	return (
 		<section id="expertise" className="expertise section-rail">
 			<ScrollReveal className="section-heading">
-				<span className="eyebrow">01 / OUR EXPERTISE</span>
-				<h2>The right expertise.<br /><em>Where it matters.</em></h2>
-				<p>Focused consulting across the databases, cloud platforms, and automation that keep your business moving.</p>
+				<span className="eyebrow">01 / OUR SERVICES</span>
+				<h2>Where Oracle expertise<br /><em>meets cloud innovation.</em></h2>
+				<p>We deliver end-to-end Oracle consulting—from EBS R12 support and RICEW development to Oracle Cloud, OIC, OAC, and Azure DevOps.</p>
 			</ScrollReveal>
 
 			<ScrollReveal delay={0.08} className="visual-exhibit">
@@ -45,8 +45,8 @@ export function Expertise() {
 						/>
 					</div>
 					<figcaption className="exhibit-caption">
-						<span className="eyebrow"><span className="status-dot is-live" /> ENTERPRISE ORACLE &amp; CLOUD FOUNDATION</span>
-						<span>EBS R12 · FUSION CLOUD · OAF · PL/SQL · AWS</span>
+						<span className="eyebrow"><span className="status-dot is-live" /> MAXIMIZING ENTERPRISE TECHNOLOGY VALUE</span>
+						<span>ORACLE EBS · FUSION CLOUD · OIC · OAC · AZURE DEVOPS</span>
 					</figcaption>
 				</figure>
 			</ScrollReveal>
@@ -71,7 +71,7 @@ export function Expertise() {
 									</div>
 									<details>
 										<summary>
-											How we can help <Plus size={16} aria-hidden="true" />
+											Service capabilities <Plus size={16} aria-hidden="true" />
 										</summary>
 										<div className="service-detail">
 											<p>{service.detail}</p>
@@ -99,7 +99,7 @@ export function Expertise() {
 			<ScrollReveal delay={0.08} className="stack-matrix">
 				<div className="stack-header">
 					<span className="eyebrow">PLATFORMS &amp; TECHNICAL ECOSYSTEM</span>
-					<p>Core technologies, frameworks, and cloud services supported across engagements.</p>
+					<p>Core Oracle, cloud, integration, and DevOps technologies we deliver.</p>
 				</div>
 				<div className="stack-grid">
 					{PLATFORM_STACK.map((col) => (

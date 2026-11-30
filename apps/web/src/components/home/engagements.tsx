@@ -6,49 +6,49 @@ const models = [
 	{
 		number: '01',
 		icon: Compass,
-		title: 'Technical Design & Advisory',
-		summary: 'Clear technical specifications, code reviews, and performance diagnostics before you build or upgrade.',
-		bestFor: '11i-to-R12 assessments, HCM Cloud mappings, and SQL/program tuning',
+		title: 'Consulting & Advisory',
+		summary: 'Clear technical assessments, architecture roadmaps, and performance diagnostics before you build or migrate.',
+		bestFor: 'EBS upgrades, Fusion Cloud readiness, OIC architecture & Azure DevOps strategy',
 		points: [
-			'Code analysis, requirement mapping, and MD-70 technical documentation',
-			'Performance bottleneck tuning and legacy FTP-to-SFTP security reviews',
-			'Practical architecture guidance bridging Oracle EBS, Fusion, and AWS',
+			'System code review, MD-70 technical specs, and transformation roadmaps',
+			'SQL/concurrent program tuning and integration bottlenecks assessment',
+			'Git branching, CI/CD, and release governance blueprints',
 		],
-		serviceOption: 'Oracle EBS & Applications',
+		serviceOption: 'Oracle E-Business Suite (EBS)',
 	},
 	{
 		number: '02',
 		icon: Layers,
-		title: 'Upgrades, Conversions & Integrations',
-		summary: 'End-to-end RICEW, OAF, OIC, and AWS engineering from build and UTP through UAT and cutover.',
-		bestFor: 'Data conversions, Workday/third-party interfaces, OTBI, and AWS pipelines',
+		title: 'Implementation, Upgrades & Integration',
+		summary: 'Full-lifecycle delivery for Fusion Cloud, OIC, OAC, RICEW customizations, APIs, and data migrations.',
+		bestFor: 'Oracle Cloud rollouts, 11i-to-R12 upgrades, REST/SOAP APIs & DevOps setup',
 		points: [
-			'PL/SQL validation packages, Open Interfaces, APIs, and SQL*Loader pipelines',
-			'Custom OAF extensions, XML Publisher templates, and OIC-to-ATP integrations',
-			'Complete unit testing, installation docs, and migration package delivery',
+			'Oracle Fusion Cloud, OIC orchestration, and OAC analytics implementation',
+			'REST/SOAP API development, third-party feeds, and validated data conversions',
+			'Azure DevOps CI/CD pipelines, test automation, and UAT/cutover delivery',
 		],
-		serviceOption: 'Data Migration & Interfaces',
+		serviceOption: 'Oracle Cloud Solutions',
 	},
 	{
 		number: '03',
 		icon: ShieldCheck,
-		title: 'Production Support & Enhancements',
-		summary: 'Reliable ongoing engineering to resolve defects, speed up programs, and strengthen operations.',
-		bestFor: 'R12/OAF support, recurring enhancements, and Oracle SR management',
+		title: 'Production Support & Managed Services',
+		summary: 'Dependable Application Management Services (AMS) and ongoing enhancements to keep critical systems running smoothly.',
+		bestFor: 'Oracle EBS R12 AMS, managed cloud services & ongoing functional/technical updates',
 		points: [
-			'Root-cause troubleshooting and Oracle Service Request (SR) follow-up',
-			'Ongoing OAF, Workflow, and reporting enhancements for business teams',
-			'Audit-ready migration automation and knowledge transfer for internal staff',
+			'Production Support & AMS with rapid root-cause troubleshooting and SR handling',
+			'Continuous technical & functional enhancements for EBS, OIC, and OAC',
+			'Proactive monitoring, release management, and team knowledge transfer',
 		],
-		serviceOption: 'Ongoing IT support',
+		serviceOption: 'Managed Support & AMS',
 	},
 ];
 
 const PIPELINE_NODES = [
-	{ label: '01 / SOURCE', title: 'Oracle EBS R12 & Legacy' },
-	{ label: '02 / TRANSFORM', title: 'PL/SQL · OIC · APIs' },
-	{ label: '03 / CLOUD & TRANSFER', title: 'AWS Lambda · SFTP · S3' },
-	{ label: '04 / OUTCOME', title: 'OTBI · ATP · Reporting' },
+	{ label: '01 / CORE ERP', title: 'Oracle EBS R12 & RICEW' },
+	{ label: '02 / INTEGRATE', title: 'OIC · REST & SOAP APIs' },
+	{ label: '03 / AUTOMATE', title: 'Azure DevOps CI/CD' },
+	{ label: '04 / CLOUD & INSIGHTS', title: 'Fusion Cloud & OAC' },
 ];
 
 export function Engagements() {
@@ -57,7 +57,7 @@ export function Engagements() {
 			<ScrollReveal className="section-heading">
 				<span className="eyebrow">03 / HOW WE ENGAGE</span>
 				<h2>Flexible support.<br /><em>Built around your team.</em></h2>
-				<p>Engage Benova for focused technical design, full-cycle conversions and integrations, or ongoing production support.</p>
+				<p>Engage Benova for targeted advisory, end-to-end cloud &amp; integration delivery, or ongoing AMS and managed services.</p>
 			</ScrollReveal>
 
 			<ScrollReveal delay={0.08} className="integration-showcase">
@@ -70,8 +70,8 @@ export function Engagements() {
 						alt="Connected cloud infrastructure nodes with glowing blue data pathways"
 					/>
 					<div className="integration-overlay">
-						<span className="eyebrow"><span className="status-dot is-live" /> CONNECTED ARCHITECTURE FLOW</span>
-						<div className="pipeline-track" aria-label="Oracle to Cloud integration flow">
+						<span className="eyebrow"><span className="status-dot is-live" /> CONNECTED ORACLE, INTEGRATION &amp; DEVOPS FLOW</span>
+						<div className="pipeline-track" aria-label="Oracle EBS to Fusion Cloud, OIC, Azure DevOps, and OAC architecture flow">
 							{PIPELINE_NODES.map((node, idx) => (
 								<div key={node.label} className="pipeline-step">
 									<div className="pipeline-node">
