@@ -18,7 +18,7 @@ export function Hero() {
 			<div className="hero-grid-bg" aria-hidden="true" />
 			<div className="hero-topline">
 				<span className="eyebrow">
-					<span className="status-dot is-live" /> 14+ YEARS OF ORACLE &amp; CLOUD EXPERTISE
+					<span className="status-dot is-live" /> ORACLE &amp; CLOUD CONSULTING
 				</span>
 				<span className="eyebrow hero-ref">BUILT ON STRONG FOUNDATIONS</span>
 			</div>
@@ -35,7 +35,7 @@ export function Hero() {
 					transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
 				>
 					<p>
-						Practical Oracle Applications, Fusion Cloud integration, and AWS engineering backed by 14+ years of full-lifecycle consulting—from R12 upgrades and RICEW delivery to automation and production support.
+						Practical Oracle Applications, Fusion Cloud integration, and AWS engineering across the full project lifecycle—from R12 upgrades and RICEW delivery to automation and production support.
 					</p>
 					<a href="#contact" className="button button-mint">
 						Start a conversation <ArrowUpRight size={19} />

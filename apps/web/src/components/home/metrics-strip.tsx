@@ -2,9 +2,9 @@ import { ScrollReveal } from '@/components/scroll-reveal';
 
 const HIGHLIGHTS = [
 	{
-		value: '14+ Years',
-		label: 'Enterprise Oracle Consulting',
-		detail: 'EBS 11i, Release 12 & Fusion Cloud delivery',
+		value: 'Oracle EBS & Cloud',
+		label: 'Proven Enterprise Delivery',
+		detail: 'EBS 11i, Release 12 & Fusion Cloud expertise',
 	},
 	{
 		value: 'Full Lifecycle',

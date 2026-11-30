@@ -4,7 +4,7 @@ import { ScrollReveal } from '@/components/scroll-reveal';
 const faqs = [
 	{
 		question: 'Which Oracle applications and modules do you specialize in?',
-		answer: 'We bring 14+ years of hands-on Oracle technical consulting across Oracle EBS (11i and R12) and Oracle Fusion / HCM Cloud—covering HRMS, iRecruitment & Talent, Oracle Projects, Inventory, Order Management, Oracle Alerts, and System Administration, plus Financials integration touchpoints (GL, AP, AR, FA, PO).',
+		answer: 'We specialize in hands-on Oracle technical consulting across Oracle EBS (11i and R12) and Oracle Fusion / HCM Cloud—covering HRMS, iRecruitment & Talent, Oracle Projects, Inventory, Order Management, Oracle Alerts, and System Administration, plus Financials integration touchpoints (GL, AP, AR, FA, PO).',
 	},
 	{
 		question: 'What types of technical development and reporting do you deliver?',

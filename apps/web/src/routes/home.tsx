@@ -14,7 +14,7 @@ export function meta({ matches, location }: Route.MetaArgs) {
 		{ matches, location },
 		{
 			title: 'Benova Tech Corp | Oracle EBS, Fusion Cloud & AWS Consulting',
-			description: '14+ years of hands-on Oracle EBS R12, Fusion Cloud (OTBI, OIC), RICEW, OAF/PLSQL, data conversions, and AWS integration consulting from Benova Tech Corp.',
+			description: 'Hands-on Oracle EBS R12, Fusion Cloud (OTBI, OIC), RICEW, OAF/PLSQL, data conversions, and AWS integration consulting from Benova Tech Corp.',
 			image: infrastructureImage,
 			jsonLd: [
 				{

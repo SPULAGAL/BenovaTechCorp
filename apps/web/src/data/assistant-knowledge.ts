@@ -28,7 +28,7 @@ const TOPICS: KnowledgeTopic[] = [
 		id: 'oracle-ebs',
 		keywords: ['oracle', 'ebs', 'r12', '11i', 'oaf', 'adf', 'workflow', 'xml', 'publisher', 'bi', 'bursting', 'ricew', 'cemli', 'hrms', 'irecruitment', 'projects', 'inventory', 'order management', 'sr', 'alert'],
 		reply: {
-			text: 'Benova Tech Corp brings 14+ years of Oracle Applications technical consulting across Oracle EBS 11i and R12—including HRMS, iRecruitment, Projects, Inventory, Order Management, and Financials touchpoints. We deliver RICEW components, custom OAF/ADF extensions, Oracle Workflow, BI/XML Publisher (including XML bursting and multilingual layouts), SQL/program performance tuning, and Oracle SR follow-up.',
+			text: 'Benova Tech Corp delivers Oracle Applications technical consulting across Oracle EBS 11i and R12—including HRMS, iRecruitment, Projects, Inventory, Order Management, and Financials touchpoints. We deliver RICEW components, custom OAF/ADF extensions, Oracle Workflow, BI/XML Publisher (including XML bursting and multilingual layouts), SQL/program performance tuning, and Oracle SR follow-up.',
 			suggestions: ['11i to R12 & Data Conversions', 'Engagement Models', 'Send an enquiry'],
 			actions: [
 				{ type: 'section', label: 'View Oracle EBS details', href: '/#oracle' },
