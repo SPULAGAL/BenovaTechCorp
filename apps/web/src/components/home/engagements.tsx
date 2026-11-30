@@ -6,41 +6,41 @@ const models = [
 	{
 		number: '01',
 		icon: Compass,
-		title: 'Consulting & Advisory',
-		summary: 'Clear technical assessments, architecture roadmaps, and performance diagnostics before you build or migrate.',
-		bestFor: 'EBS upgrades, Fusion Cloud readiness, OIC architecture & Azure DevOps strategy',
+		title: 'Technical Consulting & Advisory',
+		summary: 'Expert architectural guidance and technical assessments before you commit to major changes or migrations.',
+		bestFor: 'Strategic architecture reviews, tuning, and cloud readiness planning',
 		points: [
-			'System code review, MD-70 technical specs, and transformation roadmaps',
-			'SQL/concurrent program tuning and integration bottlenecks assessment',
-			'Git branching, CI/CD, and release governance blueprints',
+			'Architecture Reviews & Technical Assessments',
+			'Solution Design & Cloud Readiness',
+			'Performance Tuning across EBS, SQL & integrations',
 		],
 		serviceOption: 'Oracle E-Business Suite (EBS)',
 	},
 	{
 		number: '02',
 		icon: Layers,
-		title: 'Implementation, Upgrades & Integration',
-		summary: 'Full-lifecycle delivery for Fusion Cloud, OIC, OAC, RICEW customizations, APIs, and data migrations.',
-		bestFor: 'Oracle Cloud rollouts, 11i-to-R12 upgrades, REST/SOAP APIs & DevOps setup',
+		title: 'Implementation & Project Delivery',
+		summary: 'Structured full-lifecycle project execution across Oracle Cloud, OIC, OAC, EBS, and Azure DevOps.',
+		bestFor: 'Cloud rollouts, integration programs, data migrations & CI/CD setup',
 		points: [
-			'Oracle Fusion Cloud, OIC orchestration, and OAC analytics implementation',
-			'REST/SOAP API development, third-party feeds, and validated data conversions',
-			'Azure DevOps CI/CD pipelines, test automation, and UAT/cutover delivery',
+			'Oracle Cloud Projects & OIC Integrations',
+			'EBS Enhancements & Data Migration Projects',
+			'Azure DevOps Implementation & release automation',
 		],
-		serviceOption: 'Oracle Cloud Solutions',
+		serviceOption: 'Oracle Fusion Cloud & OIC',
 	},
 	{
 		number: '03',
 		icon: ShieldCheck,
-		title: 'Production Support & Managed Services',
-		summary: 'Dependable Application Management Services (AMS) and ongoing enhancements to keep critical systems running smoothly.',
-		bestFor: 'Oracle EBS R12 AMS, managed cloud services & ongoing functional/technical updates',
+		title: 'Managed Services & Production Support',
+		summary: 'Dependable daily support operations, proactive monitoring, and continuous improvements for mission-critical systems.',
+		bestFor: 'Ongoing production stability, incident resolution & Oracle SR handling',
 		points: [
-			'Production Support & AMS with rapid root-cause troubleshooting and SR handling',
-			'Continuous technical & functional enhancements for EBS, OIC, and OAC',
-			'Proactive monitoring, release management, and team knowledge transfer',
+			'Daily Support Operations & Incident Resolution',
+			'Oracle SR Management & root-cause fixes',
+			'Continuous Improvements & Application Monitoring',
 		],
-		serviceOption: 'Managed Support & AMS',
+		serviceOption: 'Managed Services & Production Support',
 	},
 ];
 
@@ -55,9 +55,9 @@ export function Engagements() {
 	return (
 		<section id="engagements" className="engagements section-rail">
 			<ScrollReveal className="section-heading">
-				<span className="eyebrow">03 / HOW WE ENGAGE</span>
-				<h2>Flexible support.<br /><em>Built around your team.</em></h2>
-				<p>Engage Benova for targeted advisory, end-to-end cloud &amp; integration delivery, or ongoing AMS and managed services.</p>
+				<span className="eyebrow">02 / HOW WE ENGAGE</span>
+				<h2>Flexible engagement models.<br /><em>Aligned with your goals.</em></h2>
+				<p>Choose the engagement model that best aligns with your business objectives and resource requirements.</p>
 			</ScrollReveal>
 
 			<ScrollReveal delay={0.08} className="integration-showcase">

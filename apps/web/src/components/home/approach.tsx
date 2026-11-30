@@ -4,8 +4,8 @@ import { ScrollReveal } from '@/components/scroll-reveal';
 const GOVERNANCE_PILLARS = [
 	'MD-70 & MD-120 Specs',
 	'UTP & UAT Validation',
-	'Least-Privilege SFTP & IAM',
-	'Post-Migration Audit Trails',
+	'Git & CI/CD Governance',
+	'Oracle SR Management',
 ];
 
 export function Approach() {
@@ -13,8 +13,8 @@ export function Approach() {
 		<section id="approach" className="approach">
 			<div className="approach-inner">
 				<ScrollReveal>
-					<span className="eyebrow">04 / OUR APPROACH &amp; GOVERNANCE</span>
-					<h2>Understand first.<br />Build with purpose.</h2>
+					<span className="eyebrow">04 / OUR APPROACH</span>
+					<h2>Understand First.<br />Build with Purpose.</h2>
 					<p>Good consulting starts with listening. We connect technical decisions to your business priorities—delivering clean code, thorough documentation, and clear communication at every step.</p>
 					<a href="#contact" className="text-link">Let’s discuss your priorities <ArrowUpRight size={18} /></a>
 					<figure className="approach-visual">
@@ -29,7 +29,7 @@ export function Approach() {
 						</div>
 						<figcaption>
 							<span>DELIVERY DISCIPLINE</span>
-							<span>MD-70 · UTP · UAT · SR SUPPORT</span>
+							<span>DISCOVER · DESIGN · DELIVER · SUPPORT</span>
 						</figcaption>
 					</figure>
 				</ScrollReveal>
@@ -38,22 +38,29 @@ export function Approach() {
 						<li>
 							<span>01</span>
 							<div>
-								<h3>Discover &amp; define</h3>
-								<p>Analyze existing code, data mappings, and business requirements to produce clear MD-70 technical designs and realistic cutover plans.</p>
+								<h3>Discover</h3>
+								<p>Analyze business requirements, existing systems, integrations, and technical challenges.</p>
 							</div>
 						</li>
 						<li>
 							<span>02</span>
 							<div>
-								<h3>Build, tune &amp; test</h3>
-								<p>Develop and tune conversions, interfaces, OAF/XML components, and cloud integrations with thorough unit testing and UAT support.</p>
+								<h3>Design</h3>
+								<p>Create scalable architecture, technical specifications, and implementation strategies.</p>
 							</div>
 						</li>
 						<li>
 							<span>03</span>
 							<div>
-								<h3>Support &amp; automate</h3>
-								<p>Provide responsive production support, manage Oracle SRs, and automate post-migration tracking and operational workflows.</p>
+								<h3>Deliver</h3>
+								<p>Develop, test, deploy, and optimize solutions using industry best practices.</p>
+							</div>
+						</li>
+						<li>
+							<span>04</span>
+							<div>
+								<h3>Support</h3>
+								<p>Provide ongoing maintenance, monitoring, enhancements, and production support.</p>
 							</div>
 						</li>
 					</ol>
@@ -72,7 +79,7 @@ export function Approach() {
 							<span className="eyebrow">
 								<ShieldCheck size={14} aria-hidden="true" /> QUALITY, SECURITY &amp; AUDIT ASSURANCE
 							</span>
-							<p>Every conversion, interface, and cloud pipeline ships with testable staging checks, encrypted key-based transport, and complete handover documentation.</p>
+							<p>Every conversion, interface, and DevOps pipeline ships with testable validation, least-privilege access, and complete handover documentation.</p>
 							<div className="governance-pills">
 								{GOVERNANCE_PILLARS.map((item) => (
 									<span key={item}>{item}</span>

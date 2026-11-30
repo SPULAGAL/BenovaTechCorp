@@ -1,49 +1,40 @@
-import { ArrowUpRight, Boxes, Briefcase, Server, Users } from 'lucide-react';
+import { Award, CheckCircle2, Handshake, Layers } from 'lucide-react';
 import { ScrollReveal } from '@/components/scroll-reveal';
-import { selectContactService } from '@/lib/contact-events';
 
-const DOMAINS = [
+const REASONS = [
 	{
-		icon: Boxes,
-		tag: 'SUPPLY CHAIN & LOGISTICS',
-		title: 'Order, Inventory & Partner Integrations',
-		description: 'Keep order management, inventory operations, and external partner feeds synchronized through resilient REST/SOAP APIs and OIC.',
-		capabilities: ['Oracle EBS Order Management & Inventory', 'REST, SOAP & SFTP partner exchanges', 'BI/XML Publisher & OAC operational reporting'],
-		serviceOption: 'Enterprise Integration',
+		icon: Award,
+		tag: '01 / SPECIALIZATION',
+		title: 'Deep Oracle Expertise',
+		description: 'Proven experience across Oracle EBS, Oracle Cloud, integrations, reporting, and enterprise applications.',
 	},
 	{
-		icon: Users,
-		tag: 'HRMS & FUSION WORKFORCE',
-		title: 'HRMS, Payroll & Fusion HCM Cloud',
-		description: 'Connect HR and payroll systems with Oracle EBS HRMS and Oracle Fusion Cloud using validated conversions, OTBI, and OIC.',
-		capabilities: ['HRMS, iRecruitment & Talent suites', 'Third-party HR/payroll inbound interfaces', 'Fusion HCM OTBI, OAC & OIC orchestration'],
-		serviceOption: 'Oracle Cloud Solutions',
+		icon: CheckCircle2,
+		tag: '02 / OUTCOMES',
+		title: 'Practical Solutions',
+		description: 'We focus on delivering business outcomes through scalable, maintainable, and cost-effective solutions.',
 	},
 	{
-		icon: Briefcase,
-		tag: 'PROJECTS, FINANCE & MIGRATIONS',
-		title: 'Upgrades, Accounting & Data Transformation',
-		description: 'Execute smooth 11i-to-R12 upgrades, data conversions, and project accounting workflows with clean audit trails.',
-		capabilities: ['Oracle Projects & Financials (GL/AP/AR/FA/PO)', 'RICEW development & high-volume conversions', 'Data migration, mapping & reconciliation'],
-		serviceOption: 'Oracle E-Business Suite (EBS)',
+		icon: Layers,
+		tag: '03 / LIFECYCLE',
+		title: 'End-to-End Delivery',
+		description: 'From design and development to testing, deployment, and production support, we manage the complete lifecycle.',
 	},
 	{
-		icon: Server,
-		tag: 'DEVOPS & MANAGED OPERATIONS',
-		title: 'Azure DevOps CI/CD & Managed AMS',
-		description: 'Accelerate release quality with Git workflows, automated testing, and dependable EBS & Cloud production support.',
-		capabilities: ['Azure DevOps CI/CD & release management', 'Test automation & version control governance', '24x5/AMS production support & tuning'],
-		serviceOption: 'Managed Support & AMS',
+		icon: Handshake,
+		tag: '04 / COLLABORATION',
+		title: 'Reliable Partnerships',
+		description: 'We work as an extension of your team, ensuring transparency, accountability, and long-term success.',
 	},
 ];
 
 export function Domains() {
 	return (
-		<section id="domains" className="domains section-rail">
+		<section id="why-benova" className="domains section-rail">
 			<ScrollReveal className="section-heading">
-				<span className="eyebrow">02 / OPERATIONAL DOMAINS</span>
-				<h2>Built for complex<br /><em>enterprise workflows.</em></h2>
-				<p>Delivering reliable Oracle EBS, Fusion Cloud, OIC, OAC, and DevOps solutions across core business functions.</p>
+				<span className="eyebrow">03 / WHY CHOOSE BENOVA</span>
+				<h2>Why organizations<br /><em>choose Benova.</em></h2>
+				<p>Senior Oracle and cloud specialists aligned to measurable reliability, clean delivery, and long-term value.</p>
 			</ScrollReveal>
 
 			<ScrollReveal delay={0.08} className="visual-exhibit">
@@ -59,34 +50,22 @@ export function Domains() {
 					</div>
 					<figcaption className="exhibit-caption">
 						<span className="eyebrow"><span className="status-dot is-live" /> ENTERPRISE WORKFLOW ALIGNMENT</span>
-						<span>SUPPLY CHAIN · WORKFORCE · FINANCE · DEVOPS</span>
+						<span>SUPPLY CHAIN · MANUFACTURING · HRMS · PROJECTS · PROCUREMENT · FINANCIALS</span>
 					</figcaption>
 				</figure>
 			</ScrollReveal>
 
 			<div className="domains-grid">
-				{DOMAINS.map((domain, index) => {
-					const Icon = domain.icon;
+				{REASONS.map((item, index) => {
+					const Icon = item.icon;
 					return (
-						<ScrollReveal key={domain.tag} delay={index * 0.07} className="domain-card">
+						<ScrollReveal key={item.tag} delay={index * 0.07} className="domain-card">
 							<div className="domain-head">
-								<span className="eyebrow">{domain.tag}</span>
+								<span className="eyebrow">{item.tag}</span>
 								<Icon size={22} strokeWidth={1.4} aria-hidden="true" />
 							</div>
-							<h3>{domain.title}</h3>
-							<p>{domain.description}</p>
-							<ul>
-								{domain.capabilities.map((cap) => (
-									<li key={cap}>{cap}</li>
-								))}
-							</ul>
-							<a
-								href="#contact"
-								className="engagement-link"
-								onClick={() => selectContactService(domain.serviceOption)}
-							>
-								Discuss this domain <ArrowUpRight size={15} />
-							</a>
+							<h3>{item.title}</h3>
+							<p>{item.description}</p>
 						</ScrollReveal>
 					);
 				})}

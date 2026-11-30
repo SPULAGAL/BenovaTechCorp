@@ -2,30 +2,37 @@ import { ScrollReveal } from '@/components/scroll-reveal';
 
 const HIGHLIGHTS = [
 	{
-		value: 'Oracle EBS',
-		label: 'Production Support & RICEW',
-		detail: 'R12 AMS, tuning, upgrades & enhancements',
+		value: 'Oracle EBS R12',
+		label: '& Oracle Fusion Cloud',
+		detail: 'PL/SQL · OAF · ADF · Oracle Workflow · XML Publisher',
 	},
 	{
-		value: 'Fusion Cloud',
-		label: 'Implementations & Modernization',
-		detail: 'End-to-end rollout & managed cloud services',
+		value: 'Oracle Cloud',
+		label: 'Integration & Analytics',
+		detail: 'OIC · OAC · ATP · VBCS · REST APIs',
 	},
 	{
-		value: 'OIC & OAC',
-		label: 'Integration & Analytics Cloud',
-		detail: 'REST/SOAP APIs, OTBI & enterprise insights',
+		value: 'DevOps',
+		label: '& Release Automation',
+		detail: 'Azure DevOps · Git · CI/CD · Automation',
 	},
 	{
-		value: 'Azure DevOps',
-		label: 'CI/CD & Release Automation',
-		detail: 'Git workflows, pipelines & test automation',
+		value: 'Managed Services',
+		label: '& Production Support',
+		detail: 'Enhancements · Integrations · Production Support',
 	},
 ];
 
 export function MetricsStrip() {
 	return (
-		<section className="metrics-strip" aria-label="Core capabilities">
+		<section className="metrics-strip" aria-label="Technology foundation">
+			<div className="foundation-intro">
+				<span className="eyebrow">THE FOUNDATION</span>
+				<h2>Oracle Expertise. <em>Cloud Innovation.</em></h2>
+				<p>
+					We combine deep Oracle application knowledge with modern cloud technologies to help businesses accelerate digital transformation, improve operational efficiency, and unlock greater value from their technology investments.
+				</p>
+			</div>
 			<div className="metrics-grid">
 				{HIGHLIGHTS.map((item, idx) => (
 					<ScrollReveal key={item.value} delay={idx * 0.06} className="metric-card">

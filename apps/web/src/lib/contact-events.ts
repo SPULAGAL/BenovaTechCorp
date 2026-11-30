@@ -4,10 +4,11 @@ export const SELECT_SERVICE_EVENT = 'benova:select-service';
 
 export const CONTACT_SERVICE_OPTIONS = [
 	'Oracle E-Business Suite (EBS)',
-	'Oracle Cloud Solutions',
-	'DevOps & Automation',
-	'Enterprise Integration',
-	'Managed Support & AMS',
+	'Oracle Fusion Cloud & OIC',
+	'Oracle Analytics Cloud (OAC)',
+	'Azure DevOps & CI/CD',
+	'Enterprise Integrations & Data Migration',
+	'Managed Services & Production Support',
 	'Something else',
 ] as const;
 

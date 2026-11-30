@@ -3,24 +3,20 @@ import { ScrollReveal } from '@/components/scroll-reveal';
 
 const faqs = [
 	{
-		question: 'What Oracle EBS and Oracle Cloud services do you provide?',
-		answer: 'We provide end-to-end consulting across Oracle E-Business Suite (EBS R12 & 11i) and Oracle Fusion Cloud—covering Production Support & AMS, custom RICEW development, performance tuning, upgrades and migrations, Oracle Integration Cloud (OIC), Oracle Analytics Cloud (OAC), and managed cloud services.',
+		question: 'What Oracle technologies do you specialize in?',
+		answer: 'Oracle EBS R12, Oracle Fusion Cloud, OIC, OAC, Oracle Workflow, OAF, XML Publisher, APIs, Interfaces, and Enterprise Integrations.',
 	},
 	{
-		question: 'How do you support DevOps and automation for enterprise teams?',
-		answer: 'We implement Azure DevOps workflows tailored to your delivery teams, including CI/CD pipeline setup, Git version control integration, structured release management, and automated testing to speed up deployments and improve release reliability.',
+		question: 'Do you provide application support services?',
+		answer: 'Yes. We provide ongoing production support, application maintenance, issue resolution, monitoring, and enhancement services.',
 	},
 	{
-		question: 'Can you integrate Oracle with third-party applications and external APIs?',
-		answer: 'Yes. We design and build REST & SOAP integrations, custom APIs, Oracle Integration Cloud (OIC) flows, and validated data migration pipelines connecting Oracle EBS and Fusion Cloud with external HR, payroll, logistics, and SaaS platforms.',
+		question: 'Can you help with Oracle Cloud migration?',
+		answer: 'Yes. We assist organizations with Oracle Cloud adoption, integrations, migration planning, implementation, and post-go-live support.',
 	},
 	{
-		question: 'Do you provide documentation, testing, and ongoing AMS support?',
-		answer: 'Yes. Every engagement includes clear technical and functional documentation (such as MD-70, MD-120, and UTP), unit and UAT validation, SQL/concurrent program tuning, and ongoing AMS production support including Oracle SR coordination.',
-	},
-	{
-		question: 'How quickly can we get started?',
-		answer: 'After you submit an enquiry, we typically respond within one business day to schedule an introductory discovery call, review your environment, and align on scope and next steps.',
+		question: 'Do you implement CI/CD and DevOps solutions?',
+		answer: 'Yes. We help establish Azure DevOps environments, Git strategies, deployment automation, CI/CD pipelines, and release management processes.',
 	},
 ];
 
@@ -30,7 +26,7 @@ export function Faq() {
 			<ScrollReveal className="faq-intro">
 				<span className="eyebrow">05 / COMMON QUESTIONS</span>
 				<h2>Clear answers<br /><em>before we begin.</em></h2>
-				<p>Everything you need to know about working with Benova Tech Corp on your Oracle, Cloud, Integration, and DevOps initiatives.</p>
+				<p>Answers to common questions about our Oracle EBS, Fusion Cloud, OIC, OAC, and Azure DevOps consulting services.</p>
 			</ScrollReveal>
 			<div className="faq-list">
 				{faqs.map((item, index) => (

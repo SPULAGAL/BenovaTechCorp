@@ -1,26 +1,26 @@
-import { ArrowUpRight, Cloud, Code2, Database, Network, Plus } from 'lucide-react';
+import { ArrowUpRight, BarChart3, Cloud, Database, GitBranch, Network, Plus } from 'lucide-react';
 import { services } from '@/data/services';
 import { ScrollReveal } from '@/components/scroll-reveal';
 import { selectContactService } from '@/lib/contact-events';
 
-const icons = [Database, Cloud, Code2, Network];
+const icons = [Database, Cloud, BarChart3, GitBranch, Network];
 
 const PLATFORM_STACK = [
 	{
-		group: 'ORACLE EBS & CORE',
-		items: ['Oracle EBS R12 & 11i', 'Production Support & AMS', 'RICEW Customizations', 'OAF, ADF & Oracle Workflow', 'BI / XML Publisher & PL/SQL'],
+		group: 'ORACLE EBS & FUSION CLOUD',
+		items: ['Oracle EBS R12', 'Oracle Fusion Cloud', 'PL/SQL & SQL', 'OAF & ADF', 'Oracle Workflow & XML Publisher'],
 	},
 	{
-		group: 'ORACLE CLOUD SOLUTIONS',
-		items: ['Oracle Fusion Cloud', 'Oracle Integration Cloud (OIC)', 'Oracle Analytics Cloud (OAC)', 'HCM Cloud & OTBI', 'Managed Cloud Services'],
+		group: 'ORACLE CLOUD TECHNOLOGIES',
+		items: ['Oracle Integration Cloud (OIC)', 'Oracle Analytics Cloud (OAC)', 'Oracle ATP Database', 'VBCS Extensions', 'REST & SOAP APIs'],
 	},
 	{
 		group: 'DEVOPS & AUTOMATION',
-		items: ['Azure DevOps', 'CI/CD Pipeline Setup', 'Git Version Control', 'Release Management', 'Test Automation'],
+		items: ['Azure DevOps', 'Git Repositories', 'CI/CD Pipelines', 'Build & Release Automation', 'Agile & Test Automation'],
 	},
 	{
-		group: 'ENTERPRISE INTEGRATION',
-		items: ['REST & SOAP APIs', 'Third-Party Integrations', 'Data Migration & Mapping', 'AWS S3, Lambda & SFTP', 'Performance Tuning & SRs'],
+		group: 'SUPPORT & INTEGRATIONS',
+		items: ['Production Support & AMS', 'Enhancements & Tuning', 'Data Conversions & ETL', 'Third-Party Integrations', 'Oracle SR Management'],
 	},
 ];
 
@@ -28,9 +28,9 @@ export function Expertise() {
 	return (
 		<section id="expertise" className="expertise section-rail">
 			<ScrollReveal className="section-heading">
-				<span className="eyebrow">01 / OUR SERVICES</span>
-				<h2>Where Oracle expertise<br /><em>meets cloud innovation.</em></h2>
-				<p>We deliver end-to-end Oracle consulting—from EBS R12 support and RICEW development to Oracle Cloud, OIC, OAC, and Azure DevOps.</p>
+				<span className="eyebrow">01 / OUR EXPERTISE</span>
+				<h2>Focused capabilities.<br /><em>Built for enterprise scale.</em></h2>
+				<p>End-to-end Oracle EBS, Fusion Cloud, OIC, OAC, Azure DevOps, and integration services tailored to your environment.</p>
 			</ScrollReveal>
 
 			<ScrollReveal delay={0.08} className="visual-exhibit">
@@ -45,8 +45,8 @@ export function Expertise() {
 						/>
 					</div>
 					<figcaption className="exhibit-caption">
-						<span className="eyebrow"><span className="status-dot is-live" /> MAXIMIZING ENTERPRISE TECHNOLOGY VALUE</span>
-						<span>ORACLE EBS · FUSION CLOUD · OIC · OAC · AZURE DEVOPS</span>
+						<span className="eyebrow"><span className="status-dot is-live" /> ENTERPRISE ORACLE &amp; CLOUD FOUNDATION</span>
+						<span>EBS R12 · FUSION CLOUD · OIC · OAC · AZURE DEVOPS</span>
 					</figcaption>
 				</figure>
 			</ScrollReveal>
@@ -63,6 +63,7 @@ export function Expertise() {
 								</div>
 								<div>
 									<h3>{service.title}</h3>
+									<span className="service-subtitle">{service.subtitle}</span>
 									<p>{service.description}</p>
 									<div className="tags">
 										{service.tags.map((tag) => (
@@ -71,7 +72,7 @@ export function Expertise() {
 									</div>
 									<details>
 										<summary>
-											Service capabilities <Plus size={16} aria-hidden="true" />
+											How we help <Plus size={16} aria-hidden="true" />
 										</summary>
 										<div className="service-detail">
 											<p>{service.detail}</p>
@@ -99,7 +100,7 @@ export function Expertise() {
 			<ScrollReveal delay={0.08} className="stack-matrix">
 				<div className="stack-header">
 					<span className="eyebrow">PLATFORMS &amp; TECHNICAL ECOSYSTEM</span>
-					<p>Core Oracle, cloud, integration, and DevOps technologies we deliver.</p>
+					<p>Core Oracle, cloud, DevOps, and integration technologies we deliver.</p>
 				</div>
 				<div className="stack-grid">
 					{PLATFORM_STACK.map((col) => (

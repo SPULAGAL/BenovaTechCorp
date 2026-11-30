@@ -15,21 +15,21 @@ type KnowledgeTopic = {
 };
 
 export const INITIAL_SUGGESTIONS = [
-	'Oracle EBS & RICEW',
-	'Oracle Cloud, OIC & OAC',
+	'Oracle EBS (R12 & RICEW)',
+	'Oracle Fusion Cloud & OIC',
+	'Oracle Analytics Cloud (OAC)',
 	'Azure DevOps & CI/CD',
-	'Enterprise Integration & APIs',
-	'Engagement & AMS Support',
+	'Enterprise Integrations & Migration',
 	'Send an enquiry',
 ];
 
 const TOPICS: KnowledgeTopic[] = [
 	{
 		id: 'oracle-ebs',
-		keywords: ['oracle', 'ebs', 'r12', '11i', 'ams', 'ricew', 'oaf', 'adf', 'workflow', 'xml', 'publisher', 'bi', 'tuning', 'upgrade', 'enhancement', 'sr'],
+		keywords: ['oracle', 'ebs', 'r12', '11i', 'ams', 'ricew', 'oaf', 'adf', 'workflow', 'xml', 'publisher', 'tuning', 'production support', 'sr'],
 		reply: {
-			text: 'We deliver full-lifecycle Oracle E-Business Suite (EBS) consulting—covering Production Support & AMS, Custom Development (RICEW), Performance Tuning, 11i-to-R12 Upgrades & Migrations, Technical & Functional Enhancements, and Integration Development.',
-			suggestions: ['Oracle Cloud, OIC & OAC', 'Enterprise Integration & APIs', 'Send an enquiry'],
+			text: 'Our Oracle E-Business Suite (EBS) practice covers full-lifecycle EBS R12 Development, RICEW Objects, OAF Customizations, Oracle Workflow, XML Publisher Reports, Data Conversions, API & Interface Development, Performance Tuning, and Production Support across Supply Chain, Manufacturing, HRMS, Projects, Procurement, and Financials.',
+			suggestions: ['Oracle Fusion Cloud & OIC', 'Enterprise Integrations & Migration', 'Send an enquiry'],
 			actions: [
 				{ type: 'section', label: 'View Oracle EBS services', href: '/#oracle' },
 				{ type: 'enquiry', label: 'Enquire about Oracle EBS', prefillService: 'Oracle E-Business Suite (EBS)' },
@@ -37,50 +37,62 @@ const TOPICS: KnowledgeTopic[] = [
 		},
 	},
 	{
-		id: 'oracle-cloud',
-		keywords: ['cloud', 'fusion', 'oic', 'oac', 'analytics', 'otbi', 'atp', 'modernization', 'managed'],
+		id: 'fusion-oic',
+		keywords: ['fusion', 'oic', 'atp', 'vbcs', 'cloud', 'migration', 'extension', 'rest', 'soap'],
 		reply: {
-			text: 'Our Oracle Cloud Solutions practice covers Oracle Fusion Cloud Implementation, Oracle Integration Cloud (OIC), Oracle Analytics Cloud (OAC), Cloud Migration & Modernization, and Managed Cloud Services.',
-			suggestions: ['Azure DevOps & CI/CD', 'Enterprise Integration & APIs', 'Send an enquiry'],
+			text: 'Our Oracle Fusion Cloud & OIC practice helps modernize business processes and connect systems across your enterprise—covering Oracle Fusion Applications, Oracle Integration Cloud (OIC), Oracle ATP Database, REST & SOAP Integrations, Application Extensions, and Cloud Migration Services.',
+			suggestions: ['Oracle Analytics Cloud (OAC)', 'Azure DevOps & CI/CD', 'Send an enquiry'],
 			actions: [
-				{ type: 'section', label: 'View Oracle Cloud Solutions', href: '/#cloud' },
-				{ type: 'enquiry', label: 'Enquire about Oracle Cloud', prefillService: 'Oracle Cloud Solutions' },
+				{ type: 'section', label: 'View Fusion Cloud & OIC', href: '/#cloud' },
+				{ type: 'enquiry', label: 'Enquire about Fusion Cloud & OIC', prefillService: 'Oracle Fusion Cloud & OIC' },
+			],
+		},
+	},
+	{
+		id: 'oac',
+		keywords: ['oac', 'analytics', 'dashboard', 'kpi', 'executive', 'visualization', 'bi', 'business intelligence', 'warehouse', 'warehousing', 'reporting'],
+		reply: {
+			text: 'Our Oracle Analytics Cloud (OAC) solutions transform enterprise data into insights through OAC Dashboards, Executive Reporting, KPI Monitoring, Data Visualization, Business Intelligence Solutions, and Data Warehousing.',
+			suggestions: ['Oracle Fusion Cloud & OIC', 'Enterprise Integrations & Migration', 'Send an enquiry'],
+			actions: [
+				{ type: 'section', label: 'View OAC solutions', href: '/#analytics' },
+				{ type: 'enquiry', label: 'Enquire about OAC Analytics', prefillService: 'Oracle Analytics Cloud (OAC)' },
 			],
 		},
 	},
 	{
 		id: 'devops',
-		keywords: ['devops', 'azure', 'ci/cd', 'cicd', 'pipeline', 'git', 'release', 'test automation', 'automation'],
+		keywords: ['devops', 'azure', 'ci/cd', 'cicd', 'git', 'branch', 'pipeline', 'build', 'release', 'agile', 'automation'],
 		reply: {
-			text: 'We help enterprise teams modernize delivery through DevOps & Automation: Azure DevOps Implementation, CI/CD Pipeline Setup, Version Control & Git Integration, Release Management, and Test Automation.',
-			suggestions: ['Oracle EBS & RICEW', 'Oracle Cloud, OIC & OAC', 'Send an enquiry'],
+			text: 'We help enterprise teams modernize delivery with Azure DevOps, Git Repositories, Branch Management, CI/CD Pipelines, Build Automation, Release Automation, and Agile Delivery governance.',
+			suggestions: ['Oracle EBS (R12 & RICEW)', 'Oracle Fusion Cloud & OIC', 'Send an enquiry'],
 			actions: [
-				{ type: 'section', label: 'View DevOps & Automation', href: '/#devops-automation' },
-				{ type: 'enquiry', label: 'Enquire about Azure DevOps', prefillService: 'DevOps & Automation' },
+				{ type: 'section', label: 'View Azure DevOps & CI/CD', href: '/#devops' },
+				{ type: 'enquiry', label: 'Enquire about Azure DevOps', prefillService: 'Azure DevOps & CI/CD' },
 			],
 		},
 	},
 	{
-		id: 'integration',
-		keywords: ['integration', 'api', 'rest', 'soap', 'third-party', 'third party', 'migration', 'transformation', 'data', 'workday', 'aws', 'sftp'],
+		id: 'integrations',
+		keywords: ['integration', 'data migration', 'conversion', 'etl', 'open interface', 'third-party', 'third party', 'api', 'hr', 'payroll', 'crm'],
 		reply: {
-			text: 'Our Enterprise Integration services cover API Development, REST & SOAP Integrations, Third-Party System Integrations, and Data Migration & Transformation—connecting Oracle EBS, Fusion Cloud, and external platforms cleanly.',
-			suggestions: ['Oracle Cloud, OIC & OAC', 'Azure DevOps & CI/CD', 'Send an enquiry'],
+			text: 'Our Enterprise Integrations & Data Migration team builds reliable connectivity across HR, Payroll, ERP, CRM, and partner systems using Oracle APIs, Open Interfaces, OIC Integrations, Third-Party Integrations, Data Conversions, and ETL Solutions.',
+			suggestions: ['Oracle Fusion Cloud & OIC', 'Azure DevOps & CI/CD', 'Send an enquiry'],
 			actions: [
-				{ type: 'section', label: 'View Enterprise Integration', href: '/#enterprise-integration' },
-				{ type: 'enquiry', label: 'Discuss an integration', prefillService: 'Enterprise Integration' },
+				{ type: 'section', label: 'View Integrations & Migration', href: '/#integrations' },
+				{ type: 'enquiry', label: 'Discuss an integration', prefillService: 'Enterprise Integrations & Data Migration' },
 			],
 		},
 	},
 	{
 		id: 'engagements',
-		keywords: ['engage', 'engagement', 'model', 'support', 'retainer', 'advisory', 'pricing', 'cost', 'quote', 'hire', 'start', 'how', 'md-70', 'utp', 'uat'],
+		keywords: ['engage', 'engagement', 'model', 'managed', 'advisory', 'pricing', 'cost', 'quote', 'hire', 'start', 'support'],
 		reply: {
-			text: 'You can engage Benova across three flexible models: (1) Consulting & Advisory, (2) Implementation, Upgrades & Integration, or (3) Production Support & Managed Services (AMS). We typically respond within 1 business day.',
-			suggestions: ['Oracle EBS & RICEW', 'Oracle Cloud, OIC & OAC', 'Send an enquiry'],
+			text: 'Benova offers three flexible engagement models: (1) Technical Consulting & Advisory, (2) Implementation & Project Delivery, and (3) Managed Services & Production Support. We respond within 1 business day.',
+			suggestions: ['Oracle EBS (R12 & RICEW)', 'Oracle Fusion Cloud & OIC', 'Send an enquiry'],
 			actions: [
 				{ type: 'section', label: 'Compare engagement models', href: '/#engagements' },
-				{ type: 'enquiry', label: 'Talk to an Expert', prefillService: 'Managed Support & AMS' },
+				{ type: 'enquiry', label: 'Start a conversation', prefillService: 'Managed Services & Production Support' },
 			],
 		},
 	},
@@ -98,15 +110,15 @@ export function matchAssistantReply(input: string): AssistantReply {
 
 	if (/\b(hi|hello|hey|greetings|good morning|good afternoon|good evening)\b/.test(normalized)) {
 		return {
-			text: 'Hello! Welcome to Benova Tech Corp—your trusted Oracle & Cloud transformation partner. How can I help you today?',
+			text: 'Hello! Welcome to Benova Tech Corp—Oracle Expertise, Cloud Innovation, and Business Transformation. How can I help you today?',
 			suggestions: INITIAL_SUGGESTIONS,
 		};
 	}
 
 	if (/\b(contact|email|talk|call|enquiry|inquiry|quote|reach|speak|expert)\b/.test(normalized)) {
 		return {
-			text: 'You can send an enquiry right here in the chat or email us directly at info@benovatechcorp.com. We typically respond within 1 business day.',
-			suggestions: ['Oracle EBS & RICEW', 'Oracle Cloud, OIC & OAC'],
+			text: 'You can send an enquiry right here in the chat or email us directly at info@benovatechcorp.com. Response Time: Within 1 Business Day.',
+			suggestions: ['Oracle EBS (R12 & RICEW)', 'Oracle Fusion Cloud & OIC'],
 			actions: [
 				{ type: 'enquiry', label: 'Open quick enquiry form' },
 				{ type: 'section', label: 'Go to Contact section', href: '/#contact' },
@@ -136,7 +148,7 @@ export function matchAssistantReply(input: string): AssistantReply {
 	}
 
 	return {
-		text: 'We specialize in Oracle E-Business Suite (EBS), Oracle Fusion Cloud, Oracle Integration Cloud (OIC), Oracle Analytics Cloud (OAC), Azure DevOps, and Enterprise Integration. Pick a topic below or send us an enquiry.',
+		text: 'We specialize in Oracle E-Business Suite (EBS), Oracle Fusion Cloud & OIC, Oracle Analytics Cloud (OAC), Azure DevOps & CI/CD, and Enterprise Integrations & Data Migration. Pick a topic below or send us an enquiry.',
 		suggestions: INITIAL_SUGGESTIONS,
 		actions: [{ type: 'enquiry', label: 'Send an enquiry' }],
 	};

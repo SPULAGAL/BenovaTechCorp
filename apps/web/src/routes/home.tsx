@@ -3,8 +3,8 @@ import { seo } from '@/lib/seo';
 import { Hero, infrastructureImage } from '@/components/home/hero';
 import { MetricsStrip } from '@/components/home/metrics-strip';
 import { Expertise } from '@/components/home/expertise';
-import { Domains } from '@/components/home/domains';
 import { Engagements } from '@/components/home/engagements';
+import { Domains } from '@/components/home/domains';
 import { Approach } from '@/components/home/approach';
 import { Faq } from '@/components/home/faq';
 import { Contact } from '@/components/home/contact';
@@ -14,7 +14,7 @@ export function meta({ matches, location }: Route.MetaArgs) {
 		{ matches, location },
 		{
 			title: 'Benova Tech Corp | Oracle EBS, Fusion Cloud, OIC, OAC & Azure DevOps',
-			description: 'Delivering Oracle EBS Support, Oracle Fusion Cloud Solutions, Azure DevOps Implementation, OIC Integrations, and OAC Analytics to accelerate your business transformation.',
+			description: 'Delivering specialized consulting across Oracle E-Business Suite (EBS), Oracle Fusion Cloud, Oracle Integration Cloud (OIC), Oracle Analytics Cloud (OAC), and Azure DevOps.',
 			image: infrastructureImage,
 			jsonLd: [
 				{
@@ -29,7 +29,7 @@ export function meta({ matches, location }: Route.MetaArgs) {
 					name: 'Benova Tech Corp',
 					url: 'https://benovatechcorp.com',
 					email: 'info@benovatechcorp.com',
-					description: 'Independent Oracle and cloud technology consulting.',
+					description: 'Enterprise Oracle EBS, Fusion Cloud, OIC, OAC, and Azure DevOps consulting.',
 				},
 			],
 		},
@@ -42,8 +42,8 @@ export default function HomePage() {
 			<Hero />
 			<MetricsStrip />
 			<Expertise />
-			<Domains />
 			<Engagements />
+			<Domains />
 			<Approach />
 			<Faq />
 			<Contact />

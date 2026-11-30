@@ -65,9 +65,9 @@ export function Contact() {
 		<section id="contact" className="contact section-rail">
 			<ScrollReveal>
 				<span className="eyebrow">06 / LET’S CONNECT</span>
-				<h2>Your next step,<br /><em>made clearer.</em></h2>
-				<p>Tell us about your Oracle or cloud challenges. Let’s explore how we can help.</p>
-				<span className="contact-note">A conversation first. A solution that fits.</span>
+				<h2>Transform Your Oracle<br /><em>and Cloud Journey.</em></h2>
+				<p>Whether you’re looking to optimize Oracle EBS, implement Oracle Cloud solutions, modernize integrations, or establish DevOps practices, Benova Tech Corp is ready to help.</p>
+				<span className="contact-note">Oracle Expertise. Cloud Innovation. Business Transformation.</span>
 
 				<div className="contact-meta">
 					<div className="contact-direct">
@@ -94,7 +94,7 @@ export function Contact() {
 					</div>
 					<p className="contact-sla">
 						<Clock size={14} aria-hidden="true" />
-						<span>Typically responds within 1 business day</span>
+						<span>Response Time: Within 1 Business Day</span>
 					</p>
 				</div>
 			</ScrollReveal>

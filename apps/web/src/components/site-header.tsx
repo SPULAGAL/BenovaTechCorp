@@ -5,7 +5,7 @@ import { ScrollProgress } from '@/components/scroll-progress';
 import { useScrollSpy } from '@/hooks/use-scroll-spy';
 import { services } from '@/data/services';
 
-const SECTIONS = ['expertise', 'domains', 'engagements', 'approach', 'faq', 'contact'];
+const SECTIONS = ['expertise', 'engagements', 'why-benova', 'approach', 'faq', 'contact'];
 
 export function SiteHeader() {
 	const [scrolled, setScrolled] = useState(false);
@@ -72,11 +72,11 @@ export function SiteHeader() {
 							</a>
 						</div>
 					</details>
-					<a href="/#domains" onClick={closeMenus} className={activeId === 'domains' ? 'is-active' : ''}>
-						Domains
-					</a>
 					<a href="/#engagements" onClick={closeMenus} className={activeId === 'engagements' ? 'is-active' : ''}>
 						Engagements
+					</a>
+					<a href="/#why-benova" onClick={closeMenus} className={activeId === 'why-benova' ? 'is-active' : ''}>
+						Why Benova
 					</a>
 					<a href="/#approach" onClick={closeMenus} className={activeId === 'approach' ? 'is-active' : ''}>
 						Approach
